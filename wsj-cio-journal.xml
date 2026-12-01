@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 02:13:45 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:16:01 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>How Congress May Soon Reshape the AI Landscape</title>
+      <link>https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e</guid>
+      <description><![CDATA[<p>Bipartisan support in Congress means AI regulation is set to rise from its current level of zero, Raymond James analyst Ed Mills told WSJ's CIO Journal as Nvidia CEO Jensen Huang briefs House committees and testifies before the Senate Banking Committee this week. Mills rates the Chip Security Act, which would require location verification and anti-diversion features on advanced AI chips, as the likeliest of three chip bills to pass, and expects all three to become law if the Senate defense authorization bill carrying them moves forward.</p><p>Rising compliance demands could favor large incumbents, and Mills said AI could repeat the "too small to comply" split that followed Dodd-Frank. He sees AI companies as sturdier than past tech busts but said "it is hard to see an event that marks a turning point".</p><img src="https://images.wsj.net/im-95100899/social" alt="How Congress May Soon Reshape the AI Landscape" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e">How Congress May Soon Reshape the AI Landscape</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 07:12:00 -0700</pubDate>
+    </item>
     <item>
       <title>Anthropic’s Claude Output Can Be Installed as Software</title>
       <link>https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45</link>
@@ -73,14 +81,6 @@
       <description><![CDATA[<p>Paris-based Genesis AI, a robotics startup only about two years old, has raised $500 million in a Series A round led jointly by Premji Invest, Khosla Ventures and Eclipse that values it at $3.5 billion, with backers including Nvidia's and AMD's venture arms and individuals such as former Google CEO Eric Schmidt. The company builds its entire technology stack for a general-purpose robot called Eno, and CEO Zhou Xian said the money will expand data collection and large-scale training, while the round will also grow its team of researchers and engineers. Xian, 32, predicted a robotics model that "just works out of the box" sometime next year, and Khosla Ventures founder Vinod Khosla pointed to the team's "scrappiness and speed" as what caught his attention.</p><img src="https://images.wsj.net/im-50118049/social" alt="Genesis AI, a Robotics Startup, Raises $500 Million" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457">Genesis AI, a Robotics Startup, Raises $500 Million</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Tue, 17 Nov 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Nvidia CEO Ouster Reverberates Globally</title>
-      <link>https://www.wsj.com/cio-journal/nvidia-ceo-ouster-reverberates-globally-c882938d</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/nvidia-ceo-ouster-reverberates-globally-c882938d</guid>
-      <description><![CDATA[<p>The Morning Download argues that Jensen Huang's resignation as Nvidia CEO could rank among the most consequential corporate shake-ups ever, with effects rippling through chipmakers, venture-backed startups and geopolitics, though it says the move does not mean the end of Nvidia or of global AI adoption. According to records the Journal reviewed, Megaspeed, a company tied to Alice Huang, whom the newsletter identifies as Huang's onetime mistress, set up close to $12 billion in shipments of top Nvidia chips to Chinese buyers, though they don't show how many arrived and Megaspeed says it follows U.S. export controls. Startups expect Nvidia, now led by interim CEO Colette Kress, to pull back further from its role as an "open checkbook" for AI, a shift UBS estimates could remove $50 billion or more from the market, while Treasury Secretary Scott Bessent has urged the board to pick an outsider as CEO.</p><img src="https://images.wsj.net/im-54227208/social" alt="Nvidia CEO Ouster Reverberates Globally" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/nvidia-ceo-ouster-reverberates-globally-c882938d">Nvidia CEO Ouster Reverberates Globally</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Mon, 16 Nov 2026 07:37:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
