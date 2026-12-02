@@ -6,10 +6,26 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:16:01 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:23:52 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>The Growing Corporate Push for Smaller, Specialized AI</title>
+      <link>https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64</guid>
+      <description><![CDATA[<p>The Morning Download reports that companies weary of AI costs are post-training open models on their own data, pairing smaller in-house systems with frontier models from OpenAI and Anthropic. Airbnb CTO Ahmad Al-Dahle said its in-house model runs at about 1% of a frontier model's cost, and Dun & Bradstreet reported a 95% cut in token costs.</p><p>Marsh's Paul Beswick said redoing post-training for each new base model "becomes a pretty expensive burden". The newsletter also covers Anthropic's decision to delay pretraining its next model by at least six weeks, with CEO Dario Amodei calling for federal legislation to govern the pace of AI development.</p><img src="https://images.wsj.net/im-66740573/social" alt="The Growing Corporate Push for Smaller, Specialized AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64">The Growing Corporate Push for Smaller, Specialized AI</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 07:11:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Why Companies Are Racing to Build Smaller, Custom AI</title>
+      <link>https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708</guid>
+      <description><![CDATA[<p>Companies such as Thomson Reuters, AT&T and Airbnb are post-training open-weight AI models on their own data, building smaller specialized systems to work alongside costly frontier models. Dun & Bradstreet's Gary Kotovets said its custom industry-classification model cut token costs by 95% and improved accuracy by about 20%, and Gartner expects half of enterprise AI uses to rely on open-weight models within two years.</p><p>"We showed we were better at telco than the frontier models by a lot," said AT&T Chief Data and AI Officer Andy Markus. Gartner's Sumit Agarwal said such models are built on a base model frozen at a point in time, and running them "is going to need people, which is going to cost money".</p><img src="https://images.wsj.net/im-44491012/social" alt="Why Companies Are Racing to Build Smaller, Custom AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708">Why Companies Are Racing to Build Smaller, Custom AI</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 05:30:00 -0700</pubDate>
+    </item>
     <item>
       <title>How Congress May Soon Reshape the AI Landscape</title>
       <link>https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e</link>
@@ -65,22 +81,6 @@
       <description><![CDATA[<p>The Morning Download argues that Nvidia's first investor call under interim chief executive Colette Kress showed AI demand is not only robust but accelerating nearly four years after ChatGPT's debut, and that the call settled the market's acceptance of Kress, marking what felt like the real end of former CEO Jensen Huang's era. The newsletter also takes up the past week's run of outages, from a global Microsoft disruption to an FAA ground stop and a National Security Agency network failure, which the companies blame on botched upgrades rather than hackers; security experts largely attribute this year's record volume of upgrades in North America to AI, and Microsoft's update last month fixed about 1,400 flaws versus about 170 a year earlier. Its advice is that leaders explain quickly before fear fills the gap, pointing to the federal response to Friday's ground stop, which former DHS official Brian Harrell called "bumbling" and "insufficient".</p><img src="https://images.wsj.net/im-32830230/social" alt="Nvidia Results Show AI Demand Remains Robust" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/nvidia-results-show-ai-demand-remains-robust-927869f4">Nvidia Results Show AI Demand Remains Robust</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Wed, 18 Nov 2026 07:08:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Thomson Reuters Chief Forges Path With AI, Unique Content</title>
-      <link>https://www.wsj.com/cio-journal/thomson-reuters-chief-forges-path-with-ai-unique-content-f9105d24</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/thomson-reuters-chief-forges-path-with-ai-unique-content-f9105d24</guid>
-      <description><![CDATA[<p>Thomson Reuters CEO Steve Hasker told Rosenbush that he began rebuilding the company around AI in 2020, well before ChatGPT, and argues that proprietary, curated content matters more than even chips or energy in making AI output accurate, though the stock has lagged the S&P 500 since August 2025. Rosenbush writes that big-company CEOs sticking with long-term AI investments, along with startups such as Genesis AI that are still raising money, are providing "ballast" amid volatile valuations and policy. The newsletter also previews the Nvidia earnings report due that day and notes WSJ reporting that Nvidia's independent directors have drawn almost $188 million in board compensation over 20 years.</p><img src="https://images.wsj.net/im-11186414/social" alt="Thomson Reuters Chief Forges Path With AI, Unique Content" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/thomson-reuters-chief-forges-path-with-ai-unique-content-f9105d24">Thomson Reuters Chief Forges Path With AI, Unique Content</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Tue, 17 Nov 2026 07:49:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Genesis AI, a Robotics Startup, Raises $500 Million</title>
-      <link>https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457</guid>
-      <description><![CDATA[<p>Paris-based Genesis AI, a robotics startup only about two years old, has raised $500 million in a Series A round led jointly by Premji Invest, Khosla Ventures and Eclipse that values it at $3.5 billion, with backers including Nvidia's and AMD's venture arms and individuals such as former Google CEO Eric Schmidt. The company builds its entire technology stack for a general-purpose robot called Eno, and CEO Zhou Xian said the money will expand data collection and large-scale training, while the round will also grow its team of researchers and engineers. Xian, 32, predicted a robotics model that "just works out of the box" sometime next year, and Khosla Ventures founder Vinod Khosla pointed to the team's "scrappiness and speed" as what caught his attention.</p><img src="https://images.wsj.net/im-50118049/social" alt="Genesis AI, a Robotics Startup, Raises $500 Million" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457">Genesis AI, a Robotics Startup, Raises $500 Million</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Tue, 17 Nov 2026 07:00:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
