@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:23:52 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:40:16 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Amazon Embraces Open Model Boom</title>
+      <link>https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb</guid>
+      <description><![CDATA[<p>Amazon Web Services has announced Ergo, an open-weight AI model aimed at businesses that would rather not use Chinese open-weight models, the Morning Download reports. Amazon's Peter DeSantis called Ergo the strongest open-weight option for complex enterprise tasks such as agents, and the company announced it alongside a new Trainium3SR chip built to speed up AI responses.</p><p>DeSantis said customers are excited to use Chinese models but are "worried about some of the supply chain and regulatory risks". The newsletter also covers Jensen Huang's nearly 12-hour closed-door House interview, which left lawmakers of both parties unsatisfied, and Micron's chief executive predicting tight chip supplies through 2028.</p><img src="https://images.wsj.net/im-74075187/social" alt="Amazon Embraces Open Model Boom" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb">Amazon Embraces Open Model Boom</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 07:38:00 -0700</pubDate>
+    </item>
     <item>
       <title>The Growing Corporate Push for Smaller, Specialized AI</title>
       <link>https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64</link>
@@ -73,14 +81,6 @@
       <description><![CDATA[<p>The Morning Download argues that Anthropic's record IPO brings some clarity to an AI boom long dogged by doubts over whether revenue and enterprise returns can justify historic capital spending, pointing to the $900.9 billion in compute commitments disclosed in the company's filing, though Yorkville Ives analyst Dan Ives noted that "The debate from here is margin against growth." Other demand signals come from Alibaba, whose fiscal second-quarter profit surged as its AI profitability improved, and Walmart, whose global e-commerce sales grew 17% after years of technology investment. The newsletter also covers tech founders rallying behind Jensen Huang's return to Nvidia and AI talk at the CMO Council Summit, where Visa CMO Frank Cooper III said marketers are now "entering B to AI."</p><img src="https://images.wsj.net/im-74124544/social" alt="Anthropic Pushes the Reset Button for AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/anthropic-pushes-the-reset-button-for-ai-2c3c9d96">Anthropic Pushes the Reset Button for AI</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Thu, 19 Nov 2026 07:31:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Nvidia Results Show AI Demand Remains Robust</title>
-      <link>https://www.wsj.com/cio-journal/nvidia-results-show-ai-demand-remains-robust-927869f4</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/nvidia-results-show-ai-demand-remains-robust-927869f4</guid>
-      <description><![CDATA[<p>The Morning Download argues that Nvidia's first investor call under interim chief executive Colette Kress showed AI demand is not only robust but accelerating nearly four years after ChatGPT's debut, and that the call settled the market's acceptance of Kress, marking what felt like the real end of former CEO Jensen Huang's era. The newsletter also takes up the past week's run of outages, from a global Microsoft disruption to an FAA ground stop and a National Security Agency network failure, which the companies blame on botched upgrades rather than hackers; security experts largely attribute this year's record volume of upgrades in North America to AI, and Microsoft's update last month fixed about 1,400 flaws versus about 170 a year earlier. Its advice is that leaders explain quickly before fear fills the gap, pointing to the federal response to Friday's ground stop, which former DHS official Brian Harrell called "bumbling" and "insufficient".</p><img src="https://images.wsj.net/im-32830230/social" alt="Nvidia Results Show AI Demand Remains Robust" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/nvidia-results-show-ai-demand-remains-robust-927869f4">Nvidia Results Show AI Demand Remains Robust</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Wed, 18 Nov 2026 07:08:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
