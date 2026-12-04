@@ -6,10 +6,26 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:40:16 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:52:58 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>How Companies Can Manage Encryption Instability</title>
+      <link>https://www.wsj.com/cio-journal/how-companies-can-manage-encryption-instability-16b9cd05</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/how-companies-can-manage-encryption-instability-16b9cd05</guid>
+      <description><![CDATA[<p>A National Security Agency warning that leading AI companies privately alerted the U.S. government to unknown weaknesses in current encryption should push companies to speed up postquantum migration work they have already started, Forrester senior analyst Madelein van der Hout wrote in a note quoted by WSJ's Morning Download. She recommends that businesses inventory where they use cryptography, prioritize systems needing long-term protection and build crypto-agility so algorithms can be swapped without a lengthy overhaul.</p><p>Van der Hout cautioned that the warning "does not tell us that today's encryption has suddenly been broken". The newsletter also previews Nvidia CEO Jensen Huang's appearance before the Senate Banking Committee, after a House committee chair said Nvidia's general counsel gave an account that differed from Huang's.</p><img src="https://images.wsj.net/im-45879110/social" alt="How Companies Can Manage Encryption Instability" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/how-companies-can-manage-encryption-instability-16b9cd05">How Companies Can Manage Encryption Instability</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Cyber Startup Method Raises $140 Million to Secure Critical Services</title>
+      <link>https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed</guid>
+      <description><![CDATA[<p>Method Security, a three-year-old startup that uses AI to help companies and government agencies defend their systems, raised $140 million in a Series B round led by Thrive Capital and Elad Gil that values it at $1.4 billion. The 40-person company plans to use the money to triple its head count, adding developers, forward-deployed engineers, salespeople and marketers.</p><p>The U.S. Space Force, U.S. Cyber Command and Blackstone are among its customers. Co-founder and CEO Sam Jones said, "We have 12 to 18 months to really set the pace of a lot of these critical institutions".</p><img src="https://images.wsj.net/im-02855361/social" alt="Cyber Startup Method Raises $140 Million to Secure Critical Services" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed">Cyber Startup Method Raises $140 Million to Secure Critical Services</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 07:03:00 -0700</pubDate>
+    </item>
     <item>
       <title>Amazon Embraces Open Model Boom</title>
       <link>https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb</link>
@@ -73,14 +89,6 @@
       <description><![CDATA[<p>Belle Lin's Morning Download argues that after a string of disruptions that began late last week as more than 450 million Microsoft 365 users lost email, tech leaders should accept that outages are inevitable and focus on resilience, including rehearsing worst-case scenarios and building an undo button for changes. Executives Lin interviewed stressed settling decision rights before a crisis, with TIAA's Sastry Durvasula warning that "Organizations that have to figure this out mid-incident lose hours they don't have," while Netskope's Mike Anderson favored rolling out updates to a small group of employees first. The newsletter also reports that National Cyber Director Sean Cairncross is leaving, to be succeeded by Defense Department CIO Kirsten Davies, as the White House draws criticism over its handling of the recent outages.</p><img src="https://images.wsj.net/im-86578361/social" alt="Tech Outages Are Inevitable. Business Chaos Doesn’t Have to Be." /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/tech-outages-are-inevitable-business-chaos-doesnt-have-to-be-8394cbaa">Tech Outages Are Inevitable. Business Chaos Doesn’t Have to Be.</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Belle Lin</dc:creator>
       <pubDate>Fri, 20 Nov 2026 07:12:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Anthropic Pushes the Reset Button for AI</title>
-      <link>https://www.wsj.com/cio-journal/anthropic-pushes-the-reset-button-for-ai-2c3c9d96</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/anthropic-pushes-the-reset-button-for-ai-2c3c9d96</guid>
-      <description><![CDATA[<p>The Morning Download argues that Anthropic's record IPO brings some clarity to an AI boom long dogged by doubts over whether revenue and enterprise returns can justify historic capital spending, pointing to the $900.9 billion in compute commitments disclosed in the company's filing, though Yorkville Ives analyst Dan Ives noted that "The debate from here is margin against growth." Other demand signals come from Alibaba, whose fiscal second-quarter profit surged as its AI profitability improved, and Walmart, whose global e-commerce sales grew 17% after years of technology investment. The newsletter also covers tech founders rallying behind Jensen Huang's return to Nvidia and AI talk at the CMO Council Summit, where Visa CMO Frank Cooper III said marketers are now "entering B to AI."</p><img src="https://images.wsj.net/im-74124544/social" alt="Anthropic Pushes the Reset Button for AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/anthropic-pushes-the-reset-button-for-ai-2c3c9d96">Anthropic Pushes the Reset Button for AI</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Thu, 19 Nov 2026 07:31:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
