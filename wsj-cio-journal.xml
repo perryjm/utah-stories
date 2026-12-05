@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:52:58 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:05:04 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’</title>
+      <link>https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409</guid>
+      <description><![CDATA[<p>Coding startup Cognition raised $3 billion at a $78 billion valuation, in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. CIO Journal's Morning Download reads the deal as a sign that startups and large enterprises are still investing in AI despite OpenAI's slowdown.</p><p>Cognition, which said it serves engineering teams at Nvidia, Goldman Sachs and NASA, said "There is a massive market for intelligence" and reported its revenue run-rate rose from nearly $900 million to over $1.4 billion since September. The newsletter also reports that OpenAI's annualized revenue has stayed flat at about $50 billion through November, nearly 20% below its own forecast.</p><img src="https://images.wsj.net/im-28676451/social" alt="Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409">Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 08:02:00 -0700</pubDate>
+    </item>
     <item>
       <title>How Companies Can Manage Encryption Instability</title>
       <link>https://www.wsj.com/cio-journal/how-companies-can-manage-encryption-instability-16b9cd05</link>
@@ -81,14 +89,6 @@
       <description><![CDATA[<p>Steven Rosenbush's Morning Download, relaying Journal reporting, says Nvidia's board reinstated Jensen Huang as CEO 11 days after his scandal-driven resignation, citing input from senior U.S. government officials. Nvidia shares surged nearly 30% Monday morning, and Rosenbush argues the reversal forces a fresh look at the outlook for AI.</p><p>The newsletter also highlights OpenAI chief scientist Jakub Pachocki's proposal for shared industry limits on model development, as AI advances in math and cybersecurity accelerate. CrowdStrike Chief Executive George Kurtz said "safety is required to let AI in," and the newsletter cites a WSJ report that CrowdStrike agreed to an all-stock Zscaler purchase valued at $43.9 billion.</p><img src="https://images.wsj.net/im-77891911/social" alt="Jensen Huang Upends AI Outlook Once Again" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/jensen-huang-upends-ai-outlook-once-again-b2bdb17d">Jensen Huang Upends AI Outlook Once Again</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Mon, 23 Nov 2026 09:09:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Tech Outages Are Inevitable. Business Chaos Doesn’t Have to Be.</title>
-      <link>https://www.wsj.com/cio-journal/tech-outages-are-inevitable-business-chaos-doesnt-have-to-be-8394cbaa</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/tech-outages-are-inevitable-business-chaos-doesnt-have-to-be-8394cbaa</guid>
-      <description><![CDATA[<p>Belle Lin's Morning Download argues that after a string of disruptions that began late last week as more than 450 million Microsoft 365 users lost email, tech leaders should accept that outages are inevitable and focus on resilience, including rehearsing worst-case scenarios and building an undo button for changes. Executives Lin interviewed stressed settling decision rights before a crisis, with TIAA's Sastry Durvasula warning that "Organizations that have to figure this out mid-incident lose hours they don't have," while Netskope's Mike Anderson favored rolling out updates to a small group of employees first. The newsletter also reports that National Cyber Director Sean Cairncross is leaving, to be succeeded by Defense Department CIO Kirsten Davies, as the White House draws criticism over its handling of the recent outages.</p><img src="https://images.wsj.net/im-86578361/social" alt="Tech Outages Are Inevitable. Business Chaos Doesn’t Have to Be." /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/tech-outages-are-inevitable-business-chaos-doesnt-have-to-be-8394cbaa">Tech Outages Are Inevitable. Business Chaos Doesn’t Have to Be.</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Belle Lin</dc:creator>
-      <pubDate>Fri, 20 Nov 2026 07:12:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
