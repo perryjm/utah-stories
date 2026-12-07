@@ -6,10 +6,18 @@
     <atom:link href="https://www.deseret.com/faith/" rel="self" type="application/rss+xml"/>
     <description>Faith news and stories from Deseret News</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:09:04 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:13:15 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>First Presidency Christmas Devotional points all to Jesus Christ</title>
+      <link>https://www.deseret.com/faith/2026/12/06/first-presidency-2026-christmas-devotional-how-to-watch/</link>
+      <guid isPermaLink="true">https://www.deseret.com/faith/2026/12/06/first-presidency-2026-christmas-devotional-how-to-watch/</guid>
+      <description><![CDATA[<p>The First Presidency's 2026 Christmas Devotional, published online Sunday, featured President D. Todd Christofferson, Elder Ulisses Soares, Elder Marcus B. Nash and Sister Nina M. Garfield. Christofferson urged listeners to reflect on the gifts that come through Jesus Christ, while Soares encouraged simple family traditions centered on the Savior.</p><p>Christofferson said "we pause and contemplate the gifts that come to us from and through Jesus Christ". Soares said a scripture, hymn or prayer "can leave sacred impressions that endure long after the moment has passed".</p><img src="https://www.deseret.com/resizer/v2/5YZEAJTMZNCLPIIPIWOXWF3IVE.jpeg?focal=0%2C0&amp;auth=37bfc767413776ba6187ef30e2afe6611fb9adc008cba16c96749a010dd74ed0&amp;width=630&amp;height=331" alt="First Presidency Christmas Devotional points all to Jesus Christ" /><br /><h3>Sources:</h3><ul><li><a href="https://www.deseret.com/faith/2026/12/06/first-presidency-2026-christmas-devotional-how-to-watch/">First Presidency Christmas Devotional points all to Jesus Christ</a> - deseret.com</li></ul>]]></description>
+      <dc:creator>Aimee Cobabe, Joel Randall, Mary Richards, Scott Taylor, Trent Toone</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 20:36:20 -0700</pubDate>
+    </item>
     <item>
       <title>Church of Jesus Christ breaks ground for Utah’s next Latter-day Saint temple</title>
       <link>https://www.deseret.com/faith/2026/12/05/church-of-jesus-christs-starts-construction-of-lehi-utah-temple/</link>
@@ -282,13 +290,5 @@
       <dc:creator>Mary Richards and Joel Randall</dc:creator>
       <pubDate>Mon, 23 Nov 2026 12:42:07 -0700</pubDate>
     </item>
-    <item>
-      <title>Elder Cook dedicates Modesto California Temple, ‘a place of thanksgiving’</title>
-      <link>https://www.deseret.com/faith/2026/11/22/elder-quentin-l-cook-dedicates-modesto-california-temple-place-of-thanksgiving/</link>
-      <guid isPermaLink="true">https://www.deseret.com/faith/2026/11/22/elder-quentin-l-cook-dedicates-modesto-california-temple-place-of-thanksgiving/</guid>
-      <description><![CDATA[<p>Elder Quentin L. Cook, a member of the Quorum of the Twelve Apostles, led the Sunday, Nov. 22, dedication of the Modesto California Temple, calling it a place of thanksgiving as the holiday week began. He said the Latter-day Saint temple comes "with numerous blessings" for God's children.</p><img src="https://www.deseret.com/resizer/v2/64SXXYWUANB6FLF5KZTFJALKN4.JPG?focal=1399%2C543&amp;auth=8b3475029fe5ab32229b7611178e05e208ad92d6356821a3b4ae7cfe01e98e65&amp;width=630&amp;height=331" alt="Elder Cook dedicates Modesto California Temple, ‘a place of thanksgiving’" /><br /><h3>Sources:</h3><ul><li><a href="https://www.deseret.com/faith/2026/11/22/elder-quentin-l-cook-dedicates-modesto-california-temple-place-of-thanksgiving/">Elder Cook dedicates Modesto California Temple, ‘a place of thanksgiving’</a> - deseret.com</li></ul>]]></description>
-      <dc:creator>Church News</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 18:51:07 -0700</pubDate>
-    </item>
-    </channel>
+</channel>
 </rss>
