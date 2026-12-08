@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:05:04 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:19:08 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Technology Is Enabling an Always-On Economy</title>
+      <link>https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069</guid>
+      <description><![CDATA[<p>Nasdaq and NYSE Arca launched overnight trading sessions, which CIO Journal's Morning Download calls a major step toward an always-on economy powered by AI agents and tokenization. Steven Rosenbush urges business leaders to consider how their own markets and processes could run closer to around the clock.</p><p>Sequoia Capital's Konstantine Buhler has predicted the shift will spread across more of the economy within five to seven years, and Alta CEO Stav Levi Neumark called it "a cultural shift in expectation". The newsletter also reports that OpenAI and Anthropic found weaknesses in internet cryptography and are speeding their move to postquantum encryption.</p><img src="https://images.wsj.net/im-15083863/social" alt="Technology Is Enabling an Always-On Economy" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069">Technology Is Enabling an Always-On Economy</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 -0700</pubDate>
+    </item>
     <item>
       <title>Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’</title>
       <link>https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409</link>
@@ -81,14 +89,6 @@
       <description><![CDATA[<p>Jensen Huang's return as Nvidia CEO leaves plenty of open questions hanging over AI, Steven Rosenbush writes in WSJ's Morning Download, noting that stock-market swings can ripple into venture capital and corporate tech buying. Lawmakers in both parties criticized the reinstatement on national-security grounds, the Journal reports, and Bloomberg reports that the Commerce Department moved Monday to put Megaspeed on its Entity List.</p><p>"The climate became more and more right as the company stock began to tumble", President Trump told the Journal, explaining that he pressed for Huang's return once told the government hadn't found that Huang broke the law. PitchBook said Nvidia is signaling tighter standards for neocloud providers, a shift Huang's return "hasn't changed".</p><img src="https://images.wsj.net/im-39339116/social" alt="AI’s Unanswered Questions" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/ais-unanswered-questions-0000937c">AI’s Unanswered Questions</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Tue, 24 Nov 2026 08:08:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Jensen Huang Upends AI Outlook Once Again</title>
-      <link>https://www.wsj.com/cio-journal/jensen-huang-upends-ai-outlook-once-again-b2bdb17d</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/jensen-huang-upends-ai-outlook-once-again-b2bdb17d</guid>
-      <description><![CDATA[<p>Steven Rosenbush's Morning Download, relaying Journal reporting, says Nvidia's board reinstated Jensen Huang as CEO 11 days after his scandal-driven resignation, citing input from senior U.S. government officials. Nvidia shares surged nearly 30% Monday morning, and Rosenbush argues the reversal forces a fresh look at the outlook for AI.</p><p>The newsletter also highlights OpenAI chief scientist Jakub Pachocki's proposal for shared industry limits on model development, as AI advances in math and cybersecurity accelerate. CrowdStrike Chief Executive George Kurtz said "safety is required to let AI in," and the newsletter cites a WSJ report that CrowdStrike agreed to an all-stock Zscaler purchase valued at $43.9 billion.</p><img src="https://images.wsj.net/im-77891911/social" alt="Jensen Huang Upends AI Outlook Once Again" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/jensen-huang-upends-ai-outlook-once-again-b2bdb17d">Jensen Huang Upends AI Outlook Once Again</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 09:09:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
