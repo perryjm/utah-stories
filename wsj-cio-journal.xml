@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:19:08 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:30:34 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Cisco’s President Says AI Can Liberate ‘Legacy’ Companies</title>
+      <link>https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db</guid>
+      <description><![CDATA[<p>Cisco President Jeetu Patel told WSJ's Steven Rosenbush that AI could free big incumbents from legacy practices rather than let AI-native startups overrun them, pointing to Cisco, where he said AI has helped get past the cost and entrenched habits that slow technology overhauls. Patel said Cisco told employees that not using AI would cost them their jobs, and the newsletter reports that eight-person teams there have given way to pairs of people managing multiple AI agents.</p><p>"In two years, there will be no such thing as a legacy company," Patel said. The issue also notes that London Stock Exchange Group headed a $52 million investment in Reflexivity, a New York startup building AI research agents for trading desks.</p><img src="https://images.wsj.net/im-57634795/social" alt="Cisco’s President Says AI Can Liberate ‘Legacy’ Companies" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db">Cisco’s President Says AI Can Liberate ‘Legacy’ Companies</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 06:43:00 -0700</pubDate>
+    </item>
     <item>
       <title>Technology Is Enabling an Always-On Economy</title>
       <link>https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069</link>
@@ -81,14 +89,6 @@
       <description><![CDATA[<p>Anthropic said Tuesday that Claude users can now install artifacts as standalone desktop apps, with an "Install as app" feature rolling out in beta for Mac and Windows, Steven Rosenbush writes in the Morning Download. According to the company, installed apps get their own icon and window outside Claude and must ask the user's permission before they can interact with the computer.</p><p>The newsletter also cites WSJ reporting that Dell and Workday topped forecasts on AI demand this week, yet Dell's shares were down more than 7% before the market opened and Workday's more than 10%. Sen. John Kennedy (R., La.), who anticipates that Nvidia's Jensen Huang will invoke the Fifth Amendment at his Dec. 3 Senate Banking Committee appearance, is quoted saying, "If I were in his shoes, I'd be pretty dadgum careful right now."</p><img src="https://images.wsj.net/im-30757736/social" alt="Anthropic’s Claude Output Can Be Installed as Software" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45">Anthropic’s Claude Output Can Be Installed as Software</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Wed, 25 Nov 2026 07:26:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>AI’s Unanswered Questions</title>
-      <link>https://www.wsj.com/cio-journal/ais-unanswered-questions-0000937c</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/ais-unanswered-questions-0000937c</guid>
-      <description><![CDATA[<p>Jensen Huang's return as Nvidia CEO leaves plenty of open questions hanging over AI, Steven Rosenbush writes in WSJ's Morning Download, noting that stock-market swings can ripple into venture capital and corporate tech buying. Lawmakers in both parties criticized the reinstatement on national-security grounds, the Journal reports, and Bloomberg reports that the Commerce Department moved Monday to put Megaspeed on its Entity List.</p><p>"The climate became more and more right as the company stock began to tumble", President Trump told the Journal, explaining that he pressed for Huang's return once told the government hadn't found that Huang broke the law. PitchBook said Nvidia is signaling tighter standards for neocloud providers, a shift Huang's return "hasn't changed".</p><img src="https://images.wsj.net/im-39339116/social" alt="AI’s Unanswered Questions" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/ais-unanswered-questions-0000937c">AI’s Unanswered Questions</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Tue, 24 Nov 2026 08:08:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
