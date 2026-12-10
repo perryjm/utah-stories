@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:30:34 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:57:29 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>The AI Backlash Builds</title>
+      <link>https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a</guid>
+      <description><![CDATA[<p>WSJ's Morning Download says lingering doubts about AI demand and returns on data center spending have been joined by fears that the technology is improving too fast, while voters grow louder in Washington about the build-out ahead of a new Congress. The newsletter says it will be watching whether enterprise demand for AI, solid so far, holds up and how far AI-driven pressure on stocks reaches the wider economy.</p><p>Stagwell CEO Mark Penn told the WSJ Leadership Institute's CEO Council Summit that "The polling on AI now is disastrous," adding that people fear for their jobs. Microsoft President Brad Smith urged Congress in a blog post to pass AI safety rules in the first half of 2027, while Senator Elizabeth Warren, the Journal reports, is expected to urge putting government inspectors in AI labs.</p><img src="https://images.wsj.net/im-39903776/social" alt="The AI Backlash Builds" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a">The AI Backlash Builds</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 07:20:00 -0700</pubDate>
+    </item>
     <item>
       <title>Cisco’s President Says AI Can Liberate ‘Legacy’ Companies</title>
       <link>https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db</link>
@@ -81,14 +89,6 @@
       <description><![CDATA[<p>Bipartisan support in Congress means AI regulation is set to rise from its current level of zero, Raymond James analyst Ed Mills told WSJ's CIO Journal as Nvidia CEO Jensen Huang briefs House committees and testifies before the Senate Banking Committee this week. Mills rates the Chip Security Act, which would require location verification and anti-diversion features on advanced AI chips, as the likeliest of three chip bills to pass, and expects all three to become law if the Senate defense authorization bill carrying them moves forward.</p><p>Rising compliance demands could favor large incumbents, and Mills said AI could repeat the "too small to comply" split that followed Dodd-Frank. He sees AI companies as sturdier than past tech busts but said "it is hard to see an event that marks a turning point".</p><img src="https://images.wsj.net/im-95100899/social" alt="How Congress May Soon Reshape the AI Landscape" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e">How Congress May Soon Reshape the AI Landscape</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Mon, 30 Nov 2026 07:12:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Anthropic’s Claude Output Can Be Installed as Software</title>
-      <link>https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45</guid>
-      <description><![CDATA[<p>Anthropic said Tuesday that Claude users can now install artifacts as standalone desktop apps, with an "Install as app" feature rolling out in beta for Mac and Windows, Steven Rosenbush writes in the Morning Download. According to the company, installed apps get their own icon and window outside Claude and must ask the user's permission before they can interact with the computer.</p><p>The newsletter also cites WSJ reporting that Dell and Workday topped forecasts on AI demand this week, yet Dell's shares were down more than 7% before the market opened and Workday's more than 10%. Sen. John Kennedy (R., La.), who anticipates that Nvidia's Jensen Huang will invoke the Fifth Amendment at his Dec. 3 Senate Banking Committee appearance, is quoted saying, "If I were in his shoes, I'd be pretty dadgum careful right now."</p><img src="https://images.wsj.net/im-30757736/social" alt="Anthropic’s Claude Output Can Be Installed as Software" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45">Anthropic’s Claude Output Can Be Installed as Software</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 07:26:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
