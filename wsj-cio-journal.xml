@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:47:39 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:58:09 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Booz Allen Is Building a Coding Agent You Can Talk To</title>
+      <link>https://www.wsj.com/cio-journal/booz-allen-is-building-a-coding-agent-you-can-talk-to-fe905710</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/booz-allen-is-building-a-coding-agent-you-can-talk-to-fe905710</guid>
+      <description><![CDATA[<p>Booz Allen Hamilton is building VoltBot, a voice-driven assistant that lets its software engineers describe an application out loud rather than type instructions, Chief Technology Officer Bill Vass said. Four teams in Vass's technology organization are already using it, and the company wants it available to every developer as part of onboarding.</p><p>Vass said VoltBot depends on recent gains in how AI understands and responds to speech, and he predicted a future in which "English becomes the new programming language". The newsletter also covers IBM's first quantum-computing revenue forecast, which targets a yearly order backlog of $5 billion by 2030.</p><img src="https://images.wsj.net/im-42445089/social" alt="Booz Allen Is Building a Coding Agent You Can Talk To" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/booz-allen-is-building-a-coding-agent-you-can-talk-to-fe905710">Booz Allen Is Building a Coding Agent You Can Talk To</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 07:14:00 -0700</pubDate>
+    </item>
     <item>
       <title>UnitedHealth Bets on AI to Reshape Litigation</title>
       <link>https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6</link>
