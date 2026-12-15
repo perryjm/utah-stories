@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:58:09 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:34:28 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Smarter AI Models, Bigger Bottlenecks</title>
+      <link>https://www.wsj.com/cio-journal/smarter-ai-models-bigger-bottlenecks-797277df</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/smarter-ai-models-bigger-bottlenecks-797277df</guid>
+      <description><![CDATA[<p>WSJ's Morning Download says that while OpenAI's new GPT-6.3 Astra model beats rivals on most benchmarks by the company's account, many companies are still struggling to get returns from AI, often because decision makers can't keep pace with faster developers. The newsletter calls that often more a management problem than a technology one, citing a Wharton and GBK Collective survey in which the top AI performers weren't the biggest job cutters but more often reorganized how work gets done around AI.</p><p>Almog Goldstein, executive director of UC Berkeley's Open Innovation Labs, recalls that developers once took longer than a vacation to work through a product manager's feature list, adding, "Now it's the opposite". The issue also reports figures seen by the Journal showing OpenAI's sales grew 3% from October to November, with corporate sales up just 1%.</p><img src="https://images.wsj.net/im-80640019/social" alt="Smarter AI Models, Bigger Bottlenecks" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/smarter-ai-models-bigger-bottlenecks-797277df">Smarter AI Models, Bigger Bottlenecks</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Tom Loftus</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 07:32:00 -0700</pubDate>
+    </item>
     <item>
       <title>Booz Allen Is Building a Coding Agent You Can Talk To</title>
       <link>https://www.wsj.com/cio-journal/booz-allen-is-building-a-coding-agent-you-can-talk-to-fe905710</link>
@@ -89,22 +97,6 @@
       <description><![CDATA[<p>The Morning Download reports that companies weary of AI costs are post-training open models on their own data, pairing smaller in-house systems with frontier models from OpenAI and Anthropic. Airbnb CTO Ahmad Al-Dahle said its in-house model runs at about 1% of a frontier model's cost, and Dun & Bradstreet reported a 95% cut in token costs.</p><p>Marsh's Paul Beswick said redoing post-training for each new base model "becomes a pretty expensive burden". The newsletter also covers Anthropic's decision to delay pretraining its next model by at least six weeks, with CEO Dario Amodei calling for federal legislation to govern the pace of AI development.</p><img src="https://images.wsj.net/im-66740573/social" alt="The Growing Corporate Push for Smaller, Specialized AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64">The Growing Corporate Push for Smaller, Specialized AI</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Belle Lin</dc:creator>
       <pubDate>Tue, 01 Dec 2026 07:11:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Why Companies Are Racing to Build Smaller, Custom AI</title>
-      <link>https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708</guid>
-      <description><![CDATA[<p>Companies such as Thomson Reuters, AT&T and Airbnb are post-training open-weight AI models on their own data, building smaller specialized systems to work alongside costly frontier models. Dun & Bradstreet's Gary Kotovets said its custom industry-classification model cut token costs by 95% and improved accuracy by about 20%, and Gartner expects half of enterprise AI uses to rely on open-weight models within two years.</p><p>"We showed we were better at telco than the frontier models by a lot," said AT&T Chief Data and AI Officer Andy Markus. Gartner's Sumit Agarwal said such models are built on a base model frozen at a point in time, and running them "is going to need people, which is going to cost money".</p><img src="https://images.wsj.net/im-44491012/social" alt="Why Companies Are Racing to Build Smaller, Custom AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708">Why Companies Are Racing to Build Smaller, Custom AI</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Belle Lin</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 05:30:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>How Congress May Soon Reshape the AI Landscape</title>
-      <link>https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e</guid>
-      <description><![CDATA[<p>Bipartisan support in Congress means AI regulation is set to rise from its current level of zero, Raymond James analyst Ed Mills told WSJ's CIO Journal as Nvidia CEO Jensen Huang briefs House committees and testifies before the Senate Banking Committee this week. Mills rates the Chip Security Act, which would require location verification and anti-diversion features on advanced AI chips, as the likeliest of three chip bills to pass, and expects all three to become law if the Senate defense authorization bill carrying them moves forward.</p><p>Rising compliance demands could favor large incumbents, and Mills said AI could repeat the "too small to comply" split that followed Dodd-Frank. He sees AI companies as sturdier than past tech busts but said "it is hard to see an event that marks a turning point".</p><img src="https://images.wsj.net/im-95100899/social" alt="How Congress May Soon Reshape the AI Landscape" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e">How Congress May Soon Reshape the AI Landscape</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 07:12:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
