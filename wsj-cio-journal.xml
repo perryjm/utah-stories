@@ -6,10 +6,34 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:34:28 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:50:55 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Business Software As We Know It Is Changing Forever</title>
+      <link>https://www.wsj.com/cio-journal/business-software-as-we-know-it-is-changing-forever-b43bc518</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/business-software-as-we-know-it-is-changing-forever-b43bc518</guid>
+      <description><![CDATA[<p>In WSJ's Morning Download, Coatue Management co-founder Thomas Laffont predicts that today's business apps will give way to AI that builds views on demand from a company's shared data, a thesis behind his continued investment in Databricks. Belle Lin reports that Databricks is raising $4 billion at a $236 billion valuation and has announced a context layer for AI agents called Unity Ontology.</p><p>"We're going to lose this concept of apps," Laffont said. The issue also cites Spencer Stuart data showing that 65% of S&P 500 CIOs hired in the year through June 2026 came from another company.</p><img src="https://images.wsj.net/im-69584392/social" alt="Business Software As We Know It Is Changing Forever" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/business-software-as-we-know-it-is-changing-forever-b43bc518">Business Software As We Know It Is Changing Forever</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 07:33:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Databricks Hits $236 Billion Valuation With New Investment</title>
+      <link>https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1</guid>
+      <description><![CDATA[<p>TPG is leading a $4 billion strategic investment in Databricks that would value the data-analytics and AI software company at $236 billion, 24% above its August valuation. The company plans to put the money into its new Unity Ontology knowledge layer and its Genie agent, and Chief Executive Ali Ghodsi said it may also acquire smaller startups in areas such as cybersecurity.</p><p>Databricks said its annual revenue run rate passed $8 billion in the quarter that ended in October. Ghodsi has defended staying private for now, calling the "crazy gyrations" of public trading unappealing.</p><img src="https://images.wsj.net/im-16783238/social" alt="Databricks Hits $236 Billion Valuation With New Investment" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1">Databricks Hits $236 Billion Valuation With New Investment</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>OpenAI Makes Pivotal Bet on Voice Interface</title>
+      <link>https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd</guid>
+      <description><![CDATA[<p>OpenAI's new Skydive feature lets people control a computer by speaking or typing, and Steven Rosenbush writes in WSJ's Morning Download that enterprise tech leaders should keep an eye on it. Rosenbush compares the voice interface to smartphones before the iPhone, while questioning whether it is a big enough advance for people to embrace widely.</p><p>OpenAI says Skydive runs more than 10 times faster than ChatGPT's existing computer-use tools and that it gives the model a continuous video view of the desktop instead of a loop of screenshots. The issue also notes that Oracle's cloud sales jumped 80%, to $14.33 billion, in its fiscal second quarter.</p><img src="https://images.wsj.net/im-78883466/social" alt="OpenAI Makes Pivotal Bet on Voice Interface" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd">OpenAI Makes Pivotal Bet on Voice Interface</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 07:36:00 -0700</pubDate>
+    </item>
     <item>
       <title>Smarter AI Models, Bigger Bottlenecks</title>
       <link>https://www.wsj.com/cio-journal/smarter-ai-models-bigger-bottlenecks-797277df</link>
@@ -81,22 +105,6 @@
       <description><![CDATA[<p>Method Security, a three-year-old startup that uses AI to help companies and government agencies defend their systems, raised $140 million in a Series B round led by Thrive Capital and Elad Gil that values it at $1.4 billion. The 40-person company plans to use the money to triple its head count, adding developers, forward-deployed engineers, salespeople and marketers.</p><p>The U.S. Space Force, U.S. Cyber Command and Blackstone are among its customers. Co-founder and CEO Sam Jones said, "We have 12 to 18 months to really set the pace of a lot of these critical institutions".</p><img src="https://images.wsj.net/im-02855361/social" alt="Cyber Startup Method Raises $140 Million to Secure Critical Services" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed">Cyber Startup Method Raises $140 Million to Secure Critical Services</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Belle Lin</dc:creator>
       <pubDate>Thu, 03 Dec 2026 07:03:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Amazon Embraces Open Model Boom</title>
-      <link>https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb</guid>
-      <description><![CDATA[<p>Amazon Web Services has announced Ergo, an open-weight AI model aimed at businesses that would rather not use Chinese open-weight models, the Morning Download reports. Amazon's Peter DeSantis called Ergo the strongest open-weight option for complex enterprise tasks such as agents, and the company announced it alongside a new Trainium3SR chip built to speed up AI responses.</p><p>DeSantis said customers are excited to use Chinese models but are "worried about some of the supply chain and regulatory risks". The newsletter also covers Jensen Huang's nearly 12-hour closed-door House interview, which left lawmakers of both parties unsatisfied, and Micron's chief executive predicting tight chip supplies through 2028.</p><img src="https://images.wsj.net/im-74075187/social" alt="Amazon Embraces Open Model Boom" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb">Amazon Embraces Open Model Boom</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Belle Lin</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 07:38:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The Growing Corporate Push for Smaller, Specialized AI</title>
-      <link>https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64</guid>
-      <description><![CDATA[<p>The Morning Download reports that companies weary of AI costs are post-training open models on their own data, pairing smaller in-house systems with frontier models from OpenAI and Anthropic. Airbnb CTO Ahmad Al-Dahle said its in-house model runs at about 1% of a frontier model's cost, and Dun & Bradstreet reported a 95% cut in token costs.</p><p>Marsh's Paul Beswick said redoing post-training for each new base model "becomes a pretty expensive burden". The newsletter also covers Anthropic's decision to delay pretraining its next model by at least six weeks, with CEO Dario Amodei calling for federal legislation to govern the pace of AI development.</p><img src="https://images.wsj.net/im-66740573/social" alt="The Growing Corporate Push for Smaller, Specialized AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64">The Growing Corporate Push for Smaller, Specialized AI</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Belle Lin</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 07:11:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
