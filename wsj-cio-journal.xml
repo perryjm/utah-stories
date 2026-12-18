@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:05:55 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:17:18 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Venture Capitalist John Doerr Wants to Fix Primary Care with AI</title>
+      <link>https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c</guid>
+      <description><![CDATA[<p>Venture capitalist John Doerr is backing Tom Health, a new AI digital health company he says will give every American a personal AI doctor, as part of a bid to overhaul U.S. primary care, the WSJ's Morning Download reports. Doerr said Tom Health aims by the end of next year to take in the records of 3 million consenting patients in 15 states and reach 12 large health systems.</p><p>Doerr said Tom Health isn't meant to replace human doctors, adding, "I don't believe that AI is going to cure all diseases, at least not anytime soon." The newsletter also recaps Commerce Secretary Howard Lutnick's Senate testimony on AI chip smuggling and a Tata Consultancy Services study in which 70% of manufacturing leaders said at least some plant expansion had been blocked because returns fell short.</p><img src="https://images.wsj.net/im-86078215/social" alt="Venture Capitalist John Doerr Wants to Fix Primary Care with AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c">Venture Capitalist John Doerr Wants to Fix Primary Care with AI</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 06:17:00 -0700</pubDate>
+    </item>
     <item>
       <title>Underlying Technology Demand Remains Strong</title>
       <link>https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136</link>
@@ -89,14 +97,6 @@
       <description><![CDATA[<p>Nasdaq and NYSE Arca launched overnight trading sessions, which CIO Journal's Morning Download calls a major step toward an always-on economy powered by AI agents and tokenization. Steven Rosenbush urges business leaders to consider how their own markets and processes could run closer to around the clock.</p><p>Sequoia Capital's Konstantine Buhler has predicted the shift will spread across more of the economy within five to seven years, and Alta CEO Stav Levi Neumark called it "a cultural shift in expectation". The newsletter also reports that OpenAI and Anthropic found weaknesses in internet cryptography and are speeding their move to postquantum encryption.</p><img src="https://images.wsj.net/im-15083863/social" alt="Technology Is Enabling an Always-On Economy" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069">Technology Is Enabling an Always-On Economy</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Mon, 07 Dec 2026 06:30:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’</title>
-      <link>https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409</guid>
-      <description><![CDATA[<p>Coding startup Cognition raised $3 billion at a $78 billion valuation, in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. CIO Journal's Morning Download reads the deal as a sign that startups and large enterprises are still investing in AI despite OpenAI's slowdown.</p><p>Cognition, which said it serves engineering teams at Nvidia, Goldman Sachs and NASA, said "There is a massive market for intelligence" and reported its revenue run-rate rose from nearly $900 million to over $1.4 billion since September. The newsletter also reports that OpenAI's annualized revenue has stayed flat at about $50 billion through November, nearly 20% below its own forecast.</p><img src="https://images.wsj.net/im-28676451/social" alt="Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409">Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 08:02:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
