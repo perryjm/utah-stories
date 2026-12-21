@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:17:18 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:34:28 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Businesses Race to Get Ahead of Encryption-Cracking AI</title>
+      <link>https://www.wsj.com/cio-journal/businesses-race-to-get-ahead-of-encryption-cracking-ai-9eec10b7</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/businesses-race-to-get-ahead-of-encryption-cracking-ai-9eec10b7</guid>
+      <description><![CDATA[<p>Corporate tech leaders are being pushed to adopt stronger encryption after Anthropic research, new limits on cryptographic work at OpenAI and Anthropic, and a China-based researcher's claimed advance raised concern that AI may eventually help break today's protections, the WSJ's Belle Lin reports. The NSA has urged agencies and businesses to upgrade immediately, yet Bain & Co. found only 9% of IT and security leaders have a defined roadmap and 30% have done nothing.</p><p>Gigamon security chief Grant Yacomeni said the goal is "cryptographic agility," meaning the ability to swap algorithms, keys and policies quickly as threats change. Experian's Kathleen Peters said the credit-reporting firm is "taking all the steps we need to" even though the timing is hard to predict.</p><img src="https://images.wsj.net/im-44286196/social" alt="Businesses Race to Get Ahead of Encryption-Cracking AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/businesses-race-to-get-ahead-of-encryption-cracking-ai-9eec10b7">Businesses Race to Get Ahead of Encryption-Cracking AI</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 06:36:00 -0700</pubDate>
+    </item>
     <item>
       <title>Venture Capitalist John Doerr Wants to Fix Primary Care with AI</title>
       <link>https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c</link>
@@ -89,14 +97,6 @@
       <description><![CDATA[<p>Cisco President Jeetu Patel told WSJ's Steven Rosenbush that AI could free big incumbents from legacy practices rather than let AI-native startups overrun them, pointing to Cisco, where he said AI has helped get past the cost and entrenched habits that slow technology overhauls. Patel said Cisco told employees that not using AI would cost them their jobs, and the newsletter reports that eight-person teams there have given way to pairs of people managing multiple AI agents.</p><p>"In two years, there will be no such thing as a legacy company," Patel said. The issue also notes that London Stock Exchange Group headed a $52 million investment in Reflexivity, a New York startup building AI research agents for trading desks.</p><img src="https://images.wsj.net/im-57634795/social" alt="Cisco’s President Says AI Can Liberate ‘Legacy’ Companies" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db">Cisco’s President Says AI Can Liberate ‘Legacy’ Companies</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Tue, 08 Dec 2026 06:43:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Technology Is Enabling an Always-On Economy</title>
-      <link>https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069</guid>
-      <description><![CDATA[<p>Nasdaq and NYSE Arca launched overnight trading sessions, which CIO Journal's Morning Download calls a major step toward an always-on economy powered by AI agents and tokenization. Steven Rosenbush urges business leaders to consider how their own markets and processes could run closer to around the clock.</p><p>Sequoia Capital's Konstantine Buhler has predicted the shift will spread across more of the economy within five to seven years, and Alta CEO Stav Levi Neumark called it "a cultural shift in expectation". The newsletter also reports that OpenAI and Anthropic found weaknesses in internet cryptography and are speeding their move to postquantum encryption.</p><img src="https://images.wsj.net/im-15083863/social" alt="Technology Is Enabling an Always-On Economy" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069">Technology Is Enabling an Always-On Economy</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 -0700</pubDate>
     </item>
     </channel>
 </rss>

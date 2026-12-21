@@ -6,10 +6,90 @@
     <atom:link href="https://www.forbes.com/councils/forbestechcouncil/" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and innovation insights from Forbes Technology Council</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:23:25 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:34:28 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>AI Agents In Maintenance: Closing The Gap Between Requests And Repairs</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-agents-in-maintenance-closing-the-gap-between-requests-and-repairs</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-agents-in-maintenance-closing-the-gap-between-requests-and-repairs</guid>
+      <description><![CDATA[<p>Krish Ghosh argues that AI agents can take over the dispatching and record-keeping around maintenance repairs in hotels and factories, from clarifying a vague fault report to matching it with a qualified, available technician. Ghosh recommends judging the results by request-to-assignment time, overdue tickets and how often the same fault returns within 30 days.</p><p>The groundwork, in Ghosh's view, is an accurate knowledge base of assets, technician skills, manuals and past fixes. Supervisors should still own calls involving safety, specialist qualifications or situations that have never come up before.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6a4ec8f8874209de3bb6a1aa/0x0.jpg?format=jpg&amp;crop=4572,2570,x0,y0,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="AI Agents In Maintenance: Closing The Gap Between Requests And Repairs" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-agents-in-maintenance-closing-the-gap-between-requests-and-repairs">AI Agents In Maintenance: Closing The Gap Between Requests And Repairs</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Krish Ghosh</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 10:00:31 -0700</pubDate>
+    </item>
+    <item>
+      <title>Stop Patching Dead Code: The Three Gaps In Software Supply Chain Defense</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/stop-patching-dead-code-the-three-gaps-in-software-supply-chain-defense</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/stop-patching-dead-code-the-three-gaps-in-software-supply-chain-defense</guid>
+      <description><![CDATA[<p>Lineaje CEO Javed Hasan argues that software supply chain security should shift from finding vulnerabilities to governing what enters the build, fixing only flaws that are actually reachable at runtime and shipping safe fixes quickly. The goal, Hasan writes, should be zero exploitable vulnerabilities rather than zero vulnerabilities, with time to remediation replacing alert counts as the key measure.</p><p>Hasan cites an industry report finding that "only 4% of organizations pin all public GitHub Actions to a specific version using commit hashes" and recommends a brief quarantine before adopting new package releases. Models, datasets and agents should face the same provenance checks as code libraries.</p><img src="https://imageio.forbes.com/specials-images/imageserve/680932d61542b33c5f555af2/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Stop Patching Dead Code: The Three Gaps In Software Supply Chain Defense" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/stop-patching-dead-code-the-three-gaps-in-software-supply-chain-defense">Stop Patching Dead Code: The Three Gaps In Software Supply Chain Defense</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Javed Hasan</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 08:15:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>When Code Is Cheap, What Still Protects A Company?</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/when-code-is-cheap-what-still-protects-a-company</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/when-code-is-cheap-what-still-protects-a-company</guid>
+      <description><![CDATA[<p>Pismo founder and CTO Daniela Binatti argues that as AI makes software cheap to build and copy, a fintech's lasting advantage comes from client trust, regulatory know-how and service when things break. Binatti urges executives to measure incident response and retention as rigorously as product delivery and to reinvest AI savings into resilience and client outcomes.</p><p>Pismo still gets vetted through the bank that became its first major client when it had just 19 employees, Binatti writes. "AI reduces the cost of building software, not the cost of failure."</p><img src="https://imageio.forbes.com/specials-images/imageserve/614a14a1cbf3a1ecae96eebb/0x0.jpg?format=jpg&amp;crop=4147,2331,x0,y0,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="When Code Is Cheap, What Still Protects A Company?" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/when-code-is-cheap-what-still-protects-a-company">When Code Is Cheap, What Still Protects A Company?</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Daniela Binatti</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 08:00:33 -0700</pubDate>
+    </item>
+    <item>
+      <title>The Next Challenge For Physical AI Is Making It Work In The Real World</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/the-next-challenge-for-physical-ai-is-making-it-work-in-the-real-world</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/the-next-challenge-for-physical-ai-is-making-it-work-in-the-real-world</guid>
+      <description><![CDATA[<p>LG Electronics CEO Jae-cheol Lyu argues that physical AI will succeed only when robots perform reliably through thousands of repetitions in messy, changing factories, not in controlled demos. Lyu advises leaders to start with a single well-defined task, involve frontline workers early and feed real-world results back into training.</p><p>LG has been testing a humanoid robot at its Tennessee plant, where small shifts in lighting or equipment placement changed how it perceived tasks. Lyu also cites an IBM survey in which only 25% of organizations had taken physical AI beyond limited use cases.</p><img src="https://imageio.forbes.com/specials-images/imageserve/5f57db71653ff9e8e4d10083/0x0.jpg?format=jpg&amp;crop=4732,2661,x131,y0,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Next Challenge For Physical AI Is Making It Work In The Real World" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/the-next-challenge-for-physical-ai-is-making-it-work-in-the-real-world">The Next Challenge For Physical AI Is Making It Work In The Real World</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Jae-cheol Lyu</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>AI ROI Is Not A New Math Problem</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-roi-is-not-a-new-math-problem</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-roi-is-not-a-new-math-problem</guid>
+      <description><![CDATA[<p>Upwork engineering director Aruna Veerappan argues that companies don't need a new framework to judge AI spending, just existing delivery metrics such as DORA plus a trace from AI costs to the features they helped build and the revenue those features bring in. Veerappan recommends tagging usage-based AI spend by team and initiative and reviewing it quarterly like any other investment.</p><p>At Upwork, where some AI tool costs nearly tripled after vendors moved to usage-based pricing, per-user budgets and cost attribution helped find more than $2 million in savings. Veerappan counts only merged code as a delivery signal: "Generated code is potential."</p><img src="https://imageio.forbes.com/specials-images/imageserve/667ed04ef3f4b1e8be062396/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="AI ROI Is Not A New Math Problem" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-roi-is-not-a-new-math-problem">AI ROI Is Not A New Math Problem</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Aruna Veerappan</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Why Computers Will Play A Smaller Role In The Dental Exam Room</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/why-computers-will-play-a-smaller-role-in-the-dental-exam-room</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/why-computers-will-play-a-smaller-role-in-the-dental-exam-room</guid>
+      <description><![CDATA[<p>Henry Schein One CTO Alan Rencher predicts that dental software will move from passive record-keeping toward tools that act on their own, such as automatic benefits checks and ambient listening that drafts clinical notes during an exam. Rencher argues the payoff is time for patients and less administrative strain on clinicians, who should remain the decision makers.</p><p>Rencher notes that ambient listening requires patients' knowledge and consent. Citing ADA research that about 43% of dentists use AI for some task but fewer than 5% use it for treatment recommendations, Rencher writes, "That gap is healthy."</p><img src="https://imageio.forbes.com/specials-images/imageserve/643047f65586692ee43c0b56/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Why Computers Will Play A Smaller Role In The Dental Exam Room" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/why-computers-will-play-a-smaller-role-in-the-dental-exam-room">Why Computers Will Play A Smaller Role In The Dental Exam Room</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Alan Rencher</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 07:45:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Defining Permanent Roles Is Making Innovation At Your Company Stagnant</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/defining-permanent-roles-is-making-innovation-at-your-company-stagnant</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/defining-permanent-roles-is-making-innovation-at-your-company-stagnant</guid>
+      <description><![CDATA[<p>Stan co-founder Vitalii Dodonov argues that permanent, fixed job roles hold back innovation in the AI era, and that each hire should instead be given a defined problem and a limited time to solve it. By Dodonov's measure, a successful hire either automates the role out of existence or grows its scope enough to need a team.</p><p>Dodonov sees people who stay over a year in the same role without progressing as often a sign of stagnation, while allowing that highly repetitive jobs like data entry may still suit a fixed playbook.</p><img src="https://imageio.forbes.com/specials-images/imageserve/69974a6bffc28d8b0571dbe1/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Defining Permanent Roles Is Making Innovation At Your Company Stagnant" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/defining-permanent-roles-is-making-innovation-at-your-company-stagnant">Defining Permanent Roles Is Making Innovation At Your Company Stagnant</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Vitalii Dodonov</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 07:30:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Don't Let AI Give Away Organizational Value</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/dont-let-ai-give-away-organizational-value</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/dont-let-ai-give-away-organizational-value</guid>
+      <description><![CDATA[<p>SHI International executive Jack Hogan warns that employees can leak a company's proprietary methods, such as pricing rules or deal criteria, to outside AI models without ever sharing customer data. Hogan recommends identifying which workflows carry that knowledge, running sensitive ones on private open-weight models and training staff on how routine prompts can expose it.</p><p>AI agents connected to several internal systems add risk, Hogan writes, because they can piece together product strategy and send it out without anyone deliberately sharing it. Private deployment carries its own infrastructure and maintenance costs that should be weighed first.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b0f16d0ecd5559f9e1ad7cb/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Don't Let AI Give Away Organizational Value" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/dont-let-ai-give-away-organizational-value">Don't Let AI Give Away Organizational Value</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Jack Hogan</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 07:15:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>AI Sovereignty Is About More Than Data</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-sovereignty-is-about-more-than-data</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-sovereignty-is-about-more-than-data</guid>
+      <description><![CDATA[<p>Scality's Paul Speciale argues that AI sovereignty requires control over AI costs and over the models doing inference, not just over where data is stored. Speciale predicts that by the end of 2027 enterprises will make sovereignty decisions "workload by workload, not cloud by cloud."</p><p>Speciale describes a French financial firm moving data to a European-owned provider to limit U.S. CLOUD Act exposure, only to risk reintroducing it by sending that data to a U.S.-hosted model. Running open-weight models in-house gives control over upgrades and costs but demands new expertise.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6682b2eb4cfd376ff90984d3/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="AI Sovereignty Is About More Than Data" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-sovereignty-is-about-more-than-data">AI Sovereignty Is About More Than Data</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Paul Speciale</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>When Campus AI Looks Just Like Free AI, What Are Students Really Paying For?</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/when-campus-ai-looks-just-like-free-ai-what-are-students-really-paying-for</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/21/when-campus-ai-looks-just-like-free-ai-what-are-students-really-paying-for</guid>
+      <description><![CDATA[<p>Cloudforce leader Husein Sharaf argues that universities buying generic chatbot licenses are wasting money, since more than half of those seats go unused at campuses the firm advises while students turn to free versions of the same tools. Sharaf urges schools to connect campus AI to faculty-approved course materials in the learning management system and pay for usage tied to outcomes rather than fixed seats.</p><p>Students who bypass campus tools often upload professors' unpublished course materials into free commercial models, Sharaf writes. Arizona State University is cited as a model for guiding instructors to build on its own multi-model platform.</p><img src="https://imageio.forbes.com/specials-images/imageserve/68628ed5e490fdc06f7f0587/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="When Campus AI Looks Just Like Free AI, What Are Students Really Paying For?" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/21/when-campus-ai-looks-just-like-free-ai-what-are-students-really-paying-for">When Campus AI Looks Just Like Free AI, What Are Students Really Paying For?</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Husein Sharaf</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 -0700</pubDate>
+    </item>
     <item>
       <title>More Customer Success Managers Won’t Fix Retention, But Better Handoffs Can</title>
       <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/18/more-customer-success-managers-wont-fix-retention-but-better-handoffs-can</link>
@@ -785,78 +865,6 @@
       <description><![CDATA[<p>Forbes Technology Council members say retailers should redesign e-commerce for shoppers who find products through social feeds, marketplaces and AI assistants rather than the retailer's own site. Their most common advice is to publish complete machine-readable product data, because AI agents read catalog data rather than page design or photos.</p><p>Others suggest treating the website as a place to verify and buy, and building loyalty that follows customers across channels. Sergii Grushai of Peeklogic says a registration prompt inside the box lifted the portion of marketplace buyers the brand could identify in Salesforce from 8% to 27%.</p><img src="https://imageio.forbes.com/specials-images/imageserve/66eb38051ca09c89c1a5c3c4/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="E-Commerce Elements To Rethink In A New Era Of Product Discovery" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/e-commerce-elements-to-rethink-in-a-new-era-of-product-discovery">E-Commerce Elements To Rethink In A New Era Of Product Discovery</a> - forbes.com</li></ul>]]></description>
       <dc:creator>Expert Panel, Forbes Technology Council</dc:creator>
       <pubDate>Mon, 07 Dec 2026 11:15:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The Biggest Mistake Companies Make Is Confusing Innovation With Commercialization</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-biggest-mistake-companies-make-is-confusing-innovation-with-commercialization</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-biggest-mistake-companies-make-is-confusing-innovation-with-commercialization</guid>
-      <description><![CDATA[<p>Factorial Energy CEO Siyu Huang argues that deep-tech companies fail when they treat a lab breakthrough as success, because winning depends on manufacturing and validating a product reliably at scale. Huang urges leaders to define success for each stage, track manufacturing yield from the first pilot line and bring in manufacturing partners early.</p><p>Huang describes battery commercialization's three "valleys of death", from large-format cells to vehicle integration to production in the millions. Huang cites a Fraunhofer estimate that every extra point of scrap costs a gigafactory roughly 10 million euros annually.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b131bb69f82f8b4c9dea4d1/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Biggest Mistake Companies Make Is Confusing Innovation With Commercialization" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-biggest-mistake-companies-make-is-confusing-innovation-with-commercialization">The Biggest Mistake Companies Make Is Confusing Innovation With Commercialization</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Siyu Huang</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>A Company Brain Is Built From Decisions, Not Software</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/a-company-brain-is-built-from-decisions-not-software</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/a-company-brain-is-built-from-decisions-not-software</guid>
-      <description><![CDATA[<p>Orient Software CTO Son Nguyen argues that a useful company-wide AI knowledge base depends on governance decisions about who owns each answer, which source wins and who may see it, not on choosing a platform. Nguyen recommends starting with one workflow, admitting only documents with a named owner and verified date, and feeding back only verified corrections.</p><p>Nguyen warns that connecting more data without those rules can surface outdated policies with confidence. Nguyen cites a Gartner survey in which 40% of IT leaders delayed Microsoft 365 Copilot rollouts partly over data oversharing worries.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6ae10e83da04bea7a060c073/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="A Company Brain Is Built From Decisions, Not Software" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/a-company-brain-is-built-from-decisions-not-software">A Company Brain Is Built From Decisions, Not Software</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Son Nguyen</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 08:45:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>What Most Security Teams Don't See: Threats Show Up Online First</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/what-most-security-teams-dont-see-threats-show-up-online-first</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/what-most-security-teams-dont-see-threats-show-up-online-first</guid>
-      <description><![CDATA[<p>Liferaft CEO Jonathan Graff argues that threats to executives and facilities usually show up online days or weeks before they turn physical, so security teams should run open-source intelligence continuously rather than only after incidents. Graff recommends tying collection to specific decisions, setting baselines for normal chatter and writing down triage criteria.</p><p>Graff says Liferaft found daily posts about sabotaging AI data centers grew about sevenfold in early 2026, with language shifting from "I want to" to "we will". Graff also cites the 2019 Capital One breach, in which stolen data was posted openly on GitHub before the bank learned of it.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b13183b8bdf367558f5dc3f/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="What Most Security Teams Don't See: Threats Show Up Online First" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/what-most-security-teams-dont-see-threats-show-up-online-first">What Most Security Teams Don't See: Threats Show Up Online First</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Jonathan Graff</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 08:30:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Winning Your Procurement Transformation With A Process Architecture That Stakeholders Love</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/winning-your-procurement-transformation-with-a-process-architecture-that-stakeholders-love</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/winning-your-procurement-transformation-with-a-process-architecture-that-stakeholders-love</guid>
-      <description><![CDATA[<p>Arkestro founder Edmund Zagorin argues that procurement transformations succeed only if procurement delivers results fast enough to give stakeholders a reason to involve it early. Zagorin says predictive AI can cut process steps while improving outcomes, instead of adding control-focused rules.</p><p>Zagorin's example is a remote factory where a "No PO, no pay" rule burdens maintenance engineers. In the hypothetical, predictive maintenance and aggregated spare-parts demand lead a supplier to run a nearby warehouse, saving $1.2 million.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b1314d3586f7f56796cfd01/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Winning Your Procurement Transformation With A Process Architecture That Stakeholders Love" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/winning-your-procurement-transformation-with-a-process-architecture-that-stakeholders-love">Winning Your Procurement Transformation With A Process Architecture That Stakeholders Love</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Edmund Zagorin</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 08:15:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>AI Analytics Needs Two Business Cases</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/ai-analytics-needs-two-business-cases</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/ai-analytics-needs-two-business-cases</guid>
-      <description><![CDATA[<p>Sisense CEO Ariel Katz argues that software companies adding embedded AI analytics must prove two separate business cases, the customer's return and the vendor's own margin. Katz recommends pilots that test whether customers will pay and count the full cost per finished workflow, with retries and human review included.</p><p>Katz uses a hypothetical inventory app where an agent investigates low-stock exceptions and recommends an action before the supplier's cutoff. Katz warns against counting unused engineering capacity as savings.</p><img src="https://imageio.forbes.com/specials-images/imageserve/685ae4f05eca423112c9e32c/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="AI Analytics Needs Two Business Cases" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/ai-analytics-needs-two-business-cases">AI Analytics Needs Two Business Cases</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Ariel Katz</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The Customer Journey Has Changed. Has Your Attribution Kept Up?</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-customer-journey-has-changed-has-your-attribution-kept-up</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-customer-journey-has-changed-has-your-attribution-kept-up</guid>
-      <description><![CDATA[<p>CallRail chief product officer Ryan Johnson argues that service businesses undervalue AI-driven discovery because traditional attribution credits the first tracked click, such as paid search, instead of the AI research behind it. Johnson recommends combining campaign data with calls, texts, forms and CRM records, then testing changes before shifting budgets.</p><p>Johnson notes CallRail is a call-tracking vendor. CallRail data showed calls attributed to AI sources rose 74% between August and September 2026.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6a5faf25d2b1ea101f7c8449/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Customer Journey Has Changed. Has Your Attribution Kept Up?" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-customer-journey-has-changed-has-your-attribution-kept-up">The Customer Journey Has Changed. Has Your Attribution Kept Up?</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Ryan Johnson</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 07:45:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Wider Roads Won't Fix Agents That Drive Without A Map</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/wider-roads-wont-fix-agents-that-drive-without-a-map</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/wider-roads-wont-fix-agents-that-drive-without-a-map</guid>
-      <description><![CDATA[<p>Couchbase chief product and strategy officer Barry Morris argues that AI agents strain databases not just through volume but because they lack context, firing exploratory queries and bursts of parallel requests. Morris says adding capacity won't solve it, and recommends elastic capacity, single-call retrieval across data types and fewer separate data systems.</p><p>Morris suggests CIOs track queries and cost per completed task rather than latency alone. Morris says Couchbase testing found semantic caching useful for avoiding repeat model calls.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b1310d2afed7ecbe4504ca5/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Wider Roads Won't Fix Agents That Drive Without A Map" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/wider-roads-wont-fix-agents-that-drive-without-a-map">Wider Roads Won't Fix Agents That Drive Without A Map</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Barry Morris</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 07:30:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The Fastest Way To Lose The AI Race: Make Employees Wait For Approval</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-fastest-way-to-lose-the-ai-race-make-employees-wait-for-approval</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-fastest-way-to-lose-the-ai-race-make-employees-wait-for-approval</guid>
-      <description><![CDATA[<p>NordLayer's Andrius Buinovskis argues that slow, security-driven approval of AI tools pushes employees toward unsanctioned shadow AI and costs companies competitiveness. Buinovskis proposes guardrails that let staff adopt tools freely, including visibility into all AI use, data classification, network segmentation and prompt-level data loss prevention.</p><p>Under the scheme, critical data such as strategy plans is cut off from AI at the network level. Sensitive personal data is redacted before prompts reach an AI tool.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b11d9c1a593e549ad3c221b/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Fastest Way To Lose The AI Race: Make Employees Wait For Approval" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/the-fastest-way-to-lose-the-ai-race-make-employees-wait-for-approval">The Fastest Way To Lose The AI Race: Make Employees Wait For Approval</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Andrius Buinovskis</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 07:15:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Your AI Approval Has An Expiration Date. You Just Haven't Written It Down</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/your-ai-approval-has-an-expiration-date-you-just-havent-written-it-down</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/your-ai-approval-has-an-expiration-date-you-just-havent-written-it-down</guid>
-      <description><![CDATA[<p>Cyber risk executive Maman Ibrahim argues that AI approvals go stale as systems, uses and conditions change, so every approval should record its assumptions, the conditions that void it, a named owner and an expiry date. Ibrahim suggests boards start by writing expiration conditions for their three most consequential AI approvals this quarter.</p><p>Ibrahim recalls a fraud-screening model approved in 40 minutes that, 18 months later, had two vendor updates, two new business lines and no analyst checking its referrals. Ibrahim says the change that "catches more firms than any other" is a gradual expansion of how a tool is used.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6a3ae8b2103a8a9483ec4389/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Your AI Approval Has An Expiration Date. You Just Haven't Written It Down" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/your-ai-approval-has-an-expiration-date-you-just-havent-written-it-down">Your AI Approval Has An Expiration Date. You Just Haven't Written It Down</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Maman Ibrahim</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 07:00:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
