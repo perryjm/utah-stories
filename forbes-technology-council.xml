@@ -6,10 +6,90 @@
     <atom:link href="https://www.forbes.com/councils/forbestechcouncil/" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and innovation insights from Forbes Technology Council</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:34:28 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:47:26 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Why Enterprises Should Manage AI Context Like Production Code</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/why-enterprises-should-manage-ai-context-like-production-code</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/why-enterprises-should-manage-ai-context-like-production-code</guid>
+      <description><![CDATA[<p>ModMed data platform engineering director Sharan Senthilvasan argues that companies should manage the business context AI agents depend on, such as definitions and rules, with the same discipline as production code. Senthilvasan recommends dating and versioning that context, naming authoritative sources and accountable owners, and promoting changes only after review, regression testing and a rollback plan.</p><p>The piece suggests starting with a small proof of concept, noting that a context change can alter an agent's behavior even when "neither the application code nor the underlying model has changed."</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b2a98445a7247903f70535d/0x0.jpg?format=jpg&amp;crop=3556,2000,x220,y0,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Why Enterprises Should Manage AI Context Like Production Code" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/why-enterprises-should-manage-ai-context-like-production-code">Why Enterprises Should Manage AI Context Like Production Code</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Sharan Senthilvasan</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 09:30:49 -0700</pubDate>
+    </item>
+    <item>
+      <title>How Leaders Can Prevent Shadow AI Use At Their Organizations</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/how-leaders-can-prevent-shadow-ai-use-at-their-organizations</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/how-leaders-can-prevent-shadow-ai-use-at-their-organizations</guid>
+      <description><![CDATA[<p>INFINION Technologies CEO Olufunsho Peters argues that banning unapproved AI tools won't stop shadow AI, citing a TrustedTech-commissioned survey in which 73% of C-suite executives said they use it in some form. Peters says leaders should instead ask employees which tools they prefer, then make the approved option easy to use from day one and tailor it to each team's work.</p><p>Peters also urges ongoing feedback on the approved tool and says leaders should avoid unauthorized AI themselves.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b2a9564f58028da88b27fc6/0x0.jpg?format=jpg&amp;crop=5823,3274,x0,y9,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="How Leaders Can Prevent Shadow AI Use At Their Organizations" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/how-leaders-can-prevent-shadow-ai-use-at-their-organizations">How Leaders Can Prevent Shadow AI Use At Their Organizations</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Olufunsho Peters</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 09:00:26 -0700</pubDate>
+    </item>
+    <item>
+      <title>The New AI Differentiator</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/the-new-ai-differentiator</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/the-new-ai-differentiator</guid>
+      <description><![CDATA[<p>Zeta Global managing director Lalena Nau argues that as AI becomes universally available, competitive advantage will come from combining it with proprietary data, customer understanding and human judgment rather than from access alone. Nau lists five markers of advantage, including first-party data, anticipating customer intent and embedding AI into everyday decisions.</p><p>Nau warns that companies using similar models and data risk "arriving at similar conclusions" and indistinguishable strategies.</p><img src="https://imageio.forbes.com/specials-images/imageserve/68c9acb745dac769cecc1309/0x0.jpg?format=jpg&amp;crop=3841,2161,x0,y192,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The New AI Differentiator" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/the-new-ai-differentiator">The New AI Differentiator</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Lalena Nau</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 08:30:26 -0700</pubDate>
+    </item>
+    <item>
+      <title>The Story Is The Strategy: Turning AI Pilots Into Enterprise Impact</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/the-story-is-the-strategy-turning-ai-pilots-into-enterprise-impact</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/the-story-is-the-strategy-turning-ai-pilots-into-enterprise-impact</guid>
+      <description><![CDATA[<p>Vontier chief innovation and growth officer Rasha Hasaneen argues that AI pilots scale only when leaders clearly tell front-line workers what problem a tool solves and how it changes their jobs. Hasaneen recommends defining the problem without the word AI, agreeing on a success metric before a pilot starts and building explanations into the screens workers already use.</p><p>An augmented reality rollout for repair technicians stalled after a successful pilot, Hasaneen writes, and adoption picked up only after the team pitched the glasses for remote mentoring instead: "We had told the wrong story."</p><img src="https://imageio.forbes.com/specials-images/imageserve/656614e32643c2fb4761e838/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Story Is The Strategy: Turning AI Pilots Into Enterprise Impact" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/the-story-is-the-strategy-turning-ai-pilots-into-enterprise-impact">The Story Is The Strategy: Turning AI Pilots Into Enterprise Impact</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Rasha Hasaneen</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 08:15:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>When Machines Speak For Your Brand</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/when-machines-speak-for-your-brand</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/when-machines-speak-for-your-brand</guid>
+      <description><![CDATA[<p>Monotype chief AI officer Neeraj Gulati argues that as AI generates brand content at scale, companies need one governed source of truth that encodes their brand identity, its allowed variations and the licensing rights attached to assets such as fonts. In Gulati's model, machines run objective checks on every output while people make judgment calls that are then written back into the rules.</p><p>Gulati says the real test is the "long tail" of ad variants and agent responses that "no human will ever review."</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b29972d2852f0b306ac8920/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="When Machines Speak For Your Brand" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/when-machines-speak-for-your-brand">When Machines Speak For Your Brand</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Neeraj Gulati</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Why Cancer AI Needs More Than A Human In The Loop</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/why-cancer-ai-needs-more-than-a-human-in-the-loop</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/why-cancer-ai-needs-more-than-a-human-in-the-loop</guid>
+      <description><![CDATA[<p>AccessHope CIO Abhishek Kumar argues that AI-assisted cancer reviews need more than a physician placed in the workflow: a qualified specialist must be able to check the evidence, spot missing information and change or reject the AI's output. Kumar urges employers and health plans evaluating such services to ask who owns the recommendation, whether physicians can check and challenge the output, and how the review process is evaluated.</p><p>Kumar calls this approach "human at the helm" and cites a 2026 study in which physicians shown intentionally wrong AI suggestions scored 73.3% for diagnostic reasoning, compared with 84.9% for those given accurate ones.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b2995364b84c22d13f6a1f4/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Why Cancer AI Needs More Than A Human In The Loop" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/why-cancer-ai-needs-more-than-a-human-in-the-loop">Why Cancer AI Needs More Than A Human In The Loop</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Abhishek Kumar</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 07:45:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>What To Do When Stripe Shuts You Down, And Why It Can Help Your Business</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/what-to-do-when-stripe-shuts-you-down-and-why-it-can-help-your-business</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/what-to-do-when-stripe-shuts-you-down-and-why-it-can-help-your-business</guid>
+      <description><![CDATA[<p>pmtbox CEO Wayne Hamilton argues that a Stripe account closure often signals that a growing business has outgrown shared payment processing, since automated risk models can read a sales spike as new risk. Hamilton advises affected businesses to export their transaction history on day one, ask Stripe in writing for its reason and apply for a dedicated merchant account by day two.</p><p>Hamilton notes that since April 1, 2026, Visa has labeled a U.S. business "excessive" at a 1.5% fraud-and-dispute ratio, down from 2.2%, for businesses with at least 1,500 such reports a month. Subscription businesses generally get 30 days after termination to request that saved card data be moved to another processor, unless Stripe ended the agreement over their own breach.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b29924c90f547322cbe00d0/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="What To Do When Stripe Shuts You Down, And Why It Can Help Your Business" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/what-to-do-when-stripe-shuts-you-down-and-why-it-can-help-your-business">What To Do When Stripe Shuts You Down, And Why It Can Help Your Business</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Wayne Hamilton</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 07:30:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Three Ways Data Centers Can Build Infrastructure That Benefits Everyone</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/three-ways-data-centers-can-build-infrastructure-that-benefits-everyone</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/three-ways-data-centers-can-build-infrastructure-that-benefits-everyone</guid>
+      <description><![CDATA[<p>Aligned Data Centers CEO Andrew Schaap argues that data centers should pay for infrastructure that benefits their host communities, pointing to his company's conversion of a former General Motors plant in Perkins Township, Ohio. Schaap highlights strengthening the local power grid, funding connections such as fiber and roads, redeveloping brownfields and generating tax revenue for public services.</p><p>Schaap says the Ohio campus is projected to cut water consumption and discharge by 99% compared with the site's prior industrial use, and cites QTS's commitment in Eagle Mountain, Utah, to fund road upgrades without charging residential ratepayers.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6848591d1ac6d0355b438eb5/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Three Ways Data Centers Can Build Infrastructure That Benefits Everyone" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/three-ways-data-centers-can-build-infrastructure-that-benefits-everyone">Three Ways Data Centers Can Build Infrastructure That Benefits Everyone</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Andrew Schaap</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 07:15:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>Four Technology Trends That Will Shape Intelligent Devices In 2027</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/four-technology-trends-that-will-shape-intelligent-devices-in-2027</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/four-technology-trends-that-will-shape-intelligent-devices-in-2027</guid>
+      <description><![CDATA[<p>Ceva chief strategy officer Iri Trashanski expects 2027 to push AI into everyday devices, with physical AI moving from demos to deployment at scale and processing split more deliberately among devices, edge systems and the cloud. Trashanski also predicts a convergence of connectivity, sensing and AI, and a shift from raw processing power toward total system efficiency as the key measure of AI performance.</p><p>The goal, Trashanski writes, is to "run the right model on the right engine, in the right place, at the right time."</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b298f407a41e0bc071cb63d/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Four Technology Trends That Will Shape Intelligent Devices In 2027" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/four-technology-trends-that-will-shape-intelligent-devices-in-2027">Four Technology Trends That Will Shape Intelligent Devices In 2027</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Iri Trashanski</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 -0700</pubDate>
+    </item>
+    <item>
+      <title>AI Is Reinventing The Enterprise: Cloud Computing May Never Be The Same</title>
+      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/22/ai-is-reinventing-the-enterprise-cloud-computing-may-never-be-the-same</link>
+      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/22/ai-is-reinventing-the-enterprise-cloud-computing-may-never-be-the-same</guid>
+      <description><![CDATA[<p>Avatara founder and CEO Rob McCormick argues that AI could push cloud providers beyond selling separate infrastructure, software and services toward delivering integrated operating environments in which AI agents coordinate work across business functions. McCormick says infrastructure scale alone won't decide the industry's leaders and recommends treating AI as an architectural and operating-model challenge rather than a service-catalog feature.</p><p>McCormick writes that "An AI wrapper won't reinvent an operating model", and that human accountability has to be designed in from the start.</p><img src="https://imageio.forbes.com/specials-images/imageserve/67fd786efb4f3e1cc61b3991/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="AI Is Reinventing The Enterprise: Cloud Computing May Never Be The Same" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/22/ai-is-reinventing-the-enterprise-cloud-computing-may-never-be-the-same">AI Is Reinventing The Enterprise: Cloud Computing May Never Be The Same</a> - forbes.com</li></ul>]]></description>
+      <dc:creator>Rob McCormick</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 -0700</pubDate>
+    </item>
     <item>
       <title>AI Agents In Maintenance: Closing The Gap Between Requests And Repairs</title>
       <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/21/ai-agents-in-maintenance-closing-the-gap-between-requests-and-repairs</link>
@@ -785,86 +865,6 @@
       <description><![CDATA[<p>AMCS Group Chief Innovation Officer Evan J. Schwartz argues that companies rolling out AI without clear goals end up with rising AI bills and no measurable business gains, and that taking the tools away later may leave things worse than before. Schwartz recommends setting a vision for AI, tying the plan to the metrics that drive the business and balancing individual use with company-level adoption.</p><p>Schwartz illustrates the point with a breakfast where a veteran server explained an order mix-up by noting the restaurant had taken away its iPads and gone back to paper. Schwartz cites MIT's Project NANDA finding that tools like ChatGPT and Copilot "primarily enhance individual productivity, not P&L performance".</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b184651df00b0b024a88a71/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="What A Paper Order Pad Taught Me About Rolling Out AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/what-a-paper-order-pad-taught-me-about-rolling-out-ai">What A Paper Order Pad Taught Me About Rolling Out AI</a> - forbes.com</li></ul>]]></description>
       <dc:creator>Evan J. Schwartz</dc:creator>
       <pubDate>Tue, 08 Dec 2026 12:00:40 -0700</pubDate>
-    </item>
-    <item>
-      <title>The Hidden AI Agents Putting Enterprise Security At Risk</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-hidden-ai-agents-putting-enterprise-security-at-risk</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-hidden-ai-agents-putting-enterprise-security-at-risk</guid>
-      <description><![CDATA[<p>Proofpoint CEO Sumit Dhawan argues that most companies have far more AI agents running internally than leaders realize, because agents built into everyday platforms skip approval and security review. Dhawan says boards should start with an accurate agent inventory, give every sanctioned agent a named owner and limit each agent's data access to what its job requires.</p><p>Dhawan writes that the real number of agents typically runs 10 to 20 times higher than organizations estimate. Proofpoint's research found 76% of organizations piloting or deploying autonomous agents while 70% lack optimized AI governance.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b183a145fa8c0eca25ec083/0x0.jpg?format=jpg&amp;crop=2744,1543,x170,y0,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Hidden AI Agents Putting Enterprise Security At Risk" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-hidden-ai-agents-putting-enterprise-security-at-risk">The Hidden AI Agents Putting Enterprise Security At Risk</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Sumit Dhawan</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 10:30:56 -0700</pubDate>
-    </item>
-    <item>
-      <title>Your One-Size-Fits-All Approach To AI Security Is What Makes You Vulnerable</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/your-one-size-fits-all-approach-to-ai-security-is-what-makes-you-vulnerable</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/your-one-size-fits-all-approach-to-ai-security-is-what-makes-you-vulnerable</guid>
-      <description><![CDATA[<p>Rohit Dhamankar, Fortra's vice president of M&A and AI strategy, argues that treating AI security as a single budget line leaves companies exposed, because workforce AI, customer-facing product AI and proprietary models carry very different risks. Dhamankar says leaders should first decide which of those uses apply to them and in what proportion, then tailor controls to each.</p><p>Dhamankar warns that a retrieval pipeline that doesn't strictly limit results to the requesting customer's data is a breach in waiting, and that leaked model weights can drain a firm's competitive moat. Dhamankar also urges a shared review requiring sign-off from both security and data science before a model or product AI feature ships.</p><img src="https://imageio.forbes.com/specials-images/imageserve/695d8c866ec1052546d9098b/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Your One-Size-Fits-All Approach To AI Security Is What Makes You Vulnerable" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/your-one-size-fits-all-approach-to-ai-security-is-what-makes-you-vulnerable">Your One-Size-Fits-All Approach To AI Security Is What Makes You Vulnerable</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Rohit Dhamankar</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 08:15:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The Best Defense Against AI Risks: Good Engineering</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-best-defense-against-ai-risks-good-engineering</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-best-defense-against-ai-risks-good-engineering</guid>
-      <description><![CDATA[<p>John Snow Labs and Pacific AI CEO David Talby argues that as AI agents gain power to act on records and systems, safety must come from how the surrounding application is engineered, not from better model behavior alone. Talby recommends permissions enforced by the systems agents touch, extra approval for irreversible actions, and testing and monitoring of the tools and decisions agents use.</p><p>Talby cites a competition described in a NeurIPS 2025 study, in which "Participants submitted 1.8 million prompt-injection attacks, with over 60,000 successfully eliciting policy violations". Those researchers saw only limited correlation between how well agents resisted attacks and the size or capability of the models behind them.</p><img src="https://imageio.forbes.com/specials-images/imageserve/68ae1a016454d647abee5e0a/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Best Defense Against AI Risks: Good Engineering" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-best-defense-against-ai-risks-good-engineering">The Best Defense Against AI Risks: Good Engineering</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>David Talby</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Why Cloud Sovereignty Requires Flexibility And Not Just Independence</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/why-cloud-sovereignty-requires-flexibility-and-not-just-independence</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/why-cloud-sovereignty-requires-flexibility-and-not-just-independence</guid>
-      <description><![CDATA[<p>Omada Chief Product Officer Rick Weinberg argues that cloud sovereignty has become a board-level issue and should rest on portability rather than an all-or-nothing break from major providers. Weinberg recommends keeping one codebase that runs across public cloud, sovereign cloud and on-premises environments, along with firm control over identities and access.</p><p>Weinberg points to U.S. sanctions on the International Criminal Court, after which one prosecutor lost access to his Microsoft email account and the court moved to Germany's openDesk platform. CCIA Europe, a lobby that counts Meta and Amazon among its members, put the price of Europe reducing its dependence on U.S. cloud providers at €115 billion over 10 years.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b1722d865fd8085751418c5/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Why Cloud Sovereignty Requires Flexibility And Not Just Independence" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/why-cloud-sovereignty-requires-flexibility-and-not-just-independence">Why Cloud Sovereignty Requires Flexibility And Not Just Independence</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Rick Weinberg</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 07:45:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>When AI Makes Your Security Team Look Better Than It Is</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/when-ai-makes-your-security-team-look-better-than-it-is</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/when-ai-makes-your-security-team-look-better-than-it-is</guid>
-      <description><![CDATA[<p>Hack The Box founder and CEO Haris Pylarinos argues that AI can make security analysts look highly productive while eroding the investigative judgment they need when the tools fail or are wrong. Pylarinos recommends regular assessments in which analysts reconstruct simulated attacks with and without AI and catch flaws in AI-generated findings.</p><p>In Hack The Box's NeuroGrid capture-the-flag competition, AI-augmented teams produced 1.4x more output, while early-career teams were 12.5% slower, often getting stuck in loops. Pylarinos writes that "Reading the conclusion of an investigation is quite a different experience from conducting one".</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b17214f8fac2966dd4d8d07/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="When AI Makes Your Security Team Look Better Than It Is" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/when-ai-makes-your-security-team-look-better-than-it-is">When AI Makes Your Security Team Look Better Than It Is</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Haris Pylarinos</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 07:30:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Why Employees' Forgotten Accounts Are A Third-Party Risk</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/why-employees-forgotten-accounts-are-a-third-party-risk</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/why-employees-forgotten-accounts-are-a-third-party-risk</guid>
-      <description><![CDATA[<p>Aaron Mendes, whose company helps businesses manage employee digital footprints, argues that forgotten accounts employees open at free apps and trial services with work emails are a third-party risk most vendor lists miss. Mendes recommends continuous cleanup: find every service tied to work email, revoke unneeded OAuth grants, delete dormant accounts and their data, and watch for new sign-ups.</p><p>Inbox scans of more than 3,000 businesses by Mendes's company found an average of 64 third-party data exposures per employee. Mendes also cites Verizon's 2026 Data Breach Investigations Report, which found third parties involved in 48% of breaches, up from 30% a year earlier.</p><img src="https://imageio.forbes.com/specials-images/imageserve/69fcde2ca49a2cd48edb14fd/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Why Employees' Forgotten Accounts Are A Third-Party Risk" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/why-employees-forgotten-accounts-are-a-third-party-risk">Why Employees' Forgotten Accounts Are A Third-Party Risk</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Aaron Mendes</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 07:15:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>AI Should Change How Leaders Evaluate Infrastructure Risk</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/ai-should-change-how-leaders-evaluate-infrastructure-risk</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/ai-should-change-how-leaders-evaluate-infrastructure-risk</guid>
-      <description><![CDATA[<p>Itential co-founder and CTO Chris Wade argues that leaders should weigh the risk of leaving infrastructure unchanged as seriously as the risk of changing it, and that AI can help teams act on that evidence. Wade suggests using AI to help write automation from expert-written specifications while keeping production execution deterministic, with informed human review, set escalation rules and permissions kept separate from the model's instructions.</p><p>Wade advises starting with a single service, sorting needed configuration differences from unexplained ones and then deciding which to remediate. Progress should be tracked through measures like recurring incidents, manual interventions and how long known vulnerabilities go unresolved, Wade writes.</p><img src="https://imageio.forbes.com/specials-images/imageserve/697ba4ac69a67e64a8278c1d/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="AI Should Change How Leaders Evaluate Infrastructure Risk" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/ai-should-change-how-leaders-evaluate-infrastructure-risk">AI Should Change How Leaders Evaluate Infrastructure Risk</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Chris Wade</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The Resilience Gap Finally Gets A Dollar Figure</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-resilience-gap-finally-gets-a-dollar-figure</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-resilience-gap-finally-gets-a-dollar-figure</guid>
-      <description><![CDATA[<p>Fusion Risk Management CEO Michael Campbell argues that boards will increasingly judge resilience spending like a capital investment, asking for each critical service's financial exposure next to the recovery capability the company has actually demonstrated. Campbell says maturity scores and recovery plans alone don't show directors what revenue, margin and obligations are at risk when a service fails.</p><p>Campbell points to United Natural Foods, which estimated a $65 million to $75 million direct loss after taking parts of its IT environment offline following a June 2025 cyber incident. In a 2026 Willis survey, 60% of organizations said they regularly quantify potential cyber losses, but only 46% thought their board was well informed about how security spending reduces exposure.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6887b54e6273f20bd1ed5ac4/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The Resilience Gap Finally Gets A Dollar Figure" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/the-resilience-gap-finally-gets-a-dollar-figure">The Resilience Gap Finally Gets A Dollar Figure</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Michael Campbell</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 06:45:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Zero Trust Now Has To Cover Machines, Not Just People</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/08/zero-trust-now-has-to-cover-machines-not-just-people</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/08/zero-trust-now-has-to-cover-machines-not-just-people</guid>
-      <description><![CDATA[<p>INFINION Technologies CEO Olufunsho Peters argues that zero trust security must now cover AI agents, since companies hand them broad, long-lived access that attackers can hijack through content the agents read. Peters recommends short-lived scoped tokens, treating all agent inputs as untrusted and requiring human sign-off for high-stakes actions.</p><p>Peters points to EchoLeak, a Microsoft 365 Copilot flaw in which a crafted email led the assistant to send sensitive data outside the company. In a financial institution audit, Peters saw an analytics agent with unconstrained read permissions slip past data isolation partitions.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b16f1df1d18f86a5319b3d1/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Zero Trust Now Has To Cover Machines, Not Just People" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/08/zero-trust-now-has-to-cover-machines-not-just-people">Zero Trust Now Has To Cover Machines, Not Just People</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Olufunsho Peters</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 04:00:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>E-Commerce Elements To Rethink In A New Era Of Product Discovery</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/07/e-commerce-elements-to-rethink-in-a-new-era-of-product-discovery</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/07/e-commerce-elements-to-rethink-in-a-new-era-of-product-discovery</guid>
-      <description><![CDATA[<p>Forbes Technology Council members say retailers should redesign e-commerce for shoppers who find products through social feeds, marketplaces and AI assistants rather than the retailer's own site. Their most common advice is to publish complete machine-readable product data, because AI agents read catalog data rather than page design or photos.</p><p>Others suggest treating the website as a place to verify and buy, and building loyalty that follows customers across channels. Sergii Grushai of Peeklogic says a registration prompt inside the box lifted the portion of marketplace buyers the brand could identify in Salesforce from 8% to 27%.</p><img src="https://imageio.forbes.com/specials-images/imageserve/66eb38051ca09c89c1a5c3c4/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="E-Commerce Elements To Rethink In A New Era Of Product Discovery" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/07/e-commerce-elements-to-rethink-in-a-new-era-of-product-discovery">E-Commerce Elements To Rethink In A New Era Of Product Discovery</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Expert Panel, Forbes Technology Council</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 11:15:00 -0700</pubDate>
     </item>
     </channel>
 </rss>

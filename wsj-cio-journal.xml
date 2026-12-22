@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:34:28 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:47:26 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Company Leaders Face Pivotal Year for AI</title>
+      <link>https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668</guid>
+      <description><![CDATA[<p>In The Morning Download, WSJ's Steven Rosenbush writes that many technology leaders sense AI advances will reach a major threshold next year, leaving business leaders responsible both for capturing the technology's value and for building governance for its safe, responsible use. The newsletter also notes that Congress unanimously passed a bill cracking down on U.S. AI chips going to China, though it still needs President Trump's signature.</p><p>VAST Data co-founder Jeff Denworth said, "We are on the precipice of superintelligence or AGI", while Kaiser Permanente's Neil Cowles said CIOs in 2027 will be measured "less by the technology they deploy than by the value it creates."</p><img src="https://images.wsj.net/im-25558476/social" alt="Company Leaders Face Pivotal Year for AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668">Company Leaders Face Pivotal Year for AI</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 07:51:00 -0700</pubDate>
+    </item>
     <item>
       <title>Businesses Race to Get Ahead of Encryption-Cracking AI</title>
       <link>https://www.wsj.com/cio-journal/businesses-race-to-get-ahead-of-encryption-cracking-ai-9eec10b7</link>
@@ -89,14 +97,6 @@
       <description><![CDATA[<p>WSJ's Morning Download says lingering doubts about AI demand and returns on data center spending have been joined by fears that the technology is improving too fast, while voters grow louder in Washington about the build-out ahead of a new Congress. The newsletter says it will be watching whether enterprise demand for AI, solid so far, holds up and how far AI-driven pressure on stocks reaches the wider economy.</p><p>Stagwell CEO Mark Penn told the WSJ Leadership Institute's CEO Council Summit that "The polling on AI now is disastrous," adding that people fear for their jobs. Microsoft President Brad Smith urged Congress in a blog post to pass AI safety rules in the first half of 2027, while Senator Elizabeth Warren, the Journal reports, is expected to urge putting government inspectors in AI labs.</p><img src="https://images.wsj.net/im-39903776/social" alt="The AI Backlash Builds" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a">The AI Backlash Builds</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Wed, 09 Dec 2026 07:20:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Cisco’s President Says AI Can Liberate ‘Legacy’ Companies</title>
-      <link>https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db</guid>
-      <description><![CDATA[<p>Cisco President Jeetu Patel told WSJ's Steven Rosenbush that AI could free big incumbents from legacy practices rather than let AI-native startups overrun them, pointing to Cisco, where he said AI has helped get past the cost and entrenched habits that slow technology overhauls. Patel said Cisco told employees that not using AI would cost them their jobs, and the newsletter reports that eight-person teams there have given way to pairs of people managing multiple AI agents.</p><p>"In two years, there will be no such thing as a legacy company," Patel said. The issue also notes that London Stock Exchange Group headed a $52 million investment in Reflexivity, a New York startup building AI research agents for trading desks.</p><img src="https://images.wsj.net/im-57634795/social" alt="Cisco’s President Says AI Can Liberate ‘Legacy’ Companies" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db">Cisco’s President Says AI Can Liberate ‘Legacy’ Companies</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 06:43:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
