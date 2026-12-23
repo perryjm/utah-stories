@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:47:26 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:58:36 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>Five Trends That Will Change Enterprise Tech in 2027</title>
+      <link>https://www.wsj.com/cio-journal/five-trends-that-will-change-enterprise-tech-in-2027-85a5e1c2</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/five-trends-that-will-change-enterprise-tech-in-2027-85a5e1c2</guid>
+      <description><![CDATA[<p>In The Morning Download, WSJ's Belle Lin outlines five shifts that tech leaders, analysts and venture capitalists expect to shape enterprise technology in 2027, from a turn toward specialized AI assistants to what tech leaders say will be historic cybersecurity spending. Lin also reports that some businesses, such as Indeed, are pulling back from expecting every employee to build apps, while Sapphire Ventures' Cathy Gao predicts that an AI-native startup will acquire a publicly traded software maker next year.</p><p>CVS Health technology chief Tilak Mandadi said general-purpose agents cut businesses off from direct access to customers, and that CVS will end up "spending an incredible amount of money on cybersecurity" because of AI. Twilio CIO Shweta Gummidipudi said her focus next year is "massive process re-engineering."</p><img src="https://images.wsj.net/im-38311902/social" alt="Five Trends That Will Change Enterprise Tech in 2027" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/five-trends-that-will-change-enterprise-tech-in-2027-85a5e1c2">Five Trends That Will Change Enterprise Tech in 2027</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Belle Lin</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 -0700</pubDate>
+    </item>
     <item>
       <title>Company Leaders Face Pivotal Year for AI</title>
       <link>https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668</link>
@@ -89,14 +97,6 @@
       <description><![CDATA[<p>UnitedHealth Group has signed a multiyear deal with legal AI startup Syllo to deploy the startup's AI agent throughout its litigation team, WSJ's Morning Download reports. The company says the tool has halved the time needed to reach a first product on many labor-intensive tasks, and it expects annual savings in the tens of millions of dollars.</p><p>Chief legal officer Chris Zaetta said the move has been a "culture shift" for outside law firms, which have been "built around a business model involving the billable hour". The newsletter also cites a McKinsey Global Institute report estimating that as much as $12 trillion in U.S. value could be up for grabs from AI by 2035.</p><img src="https://images.wsj.net/im-86533586/social" alt="UnitedHealth Bets on AI to Reshape Litigation" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6">UnitedHealth Bets on AI to Reshape Litigation</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Belle Lin</dc:creator>
       <pubDate>Thu, 10 Dec 2026 07:24:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The AI Backlash Builds</title>
-      <link>https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a</guid>
-      <description><![CDATA[<p>WSJ's Morning Download says lingering doubts about AI demand and returns on data center spending have been joined by fears that the technology is improving too fast, while voters grow louder in Washington about the build-out ahead of a new Congress. The newsletter says it will be watching whether enterprise demand for AI, solid so far, holds up and how far AI-driven pressure on stocks reaches the wider economy.</p><p>Stagwell CEO Mark Penn told the WSJ Leadership Institute's CEO Council Summit that "The polling on AI now is disastrous," adding that people fear for their jobs. Microsoft President Brad Smith urged Congress in a blog post to pass AI safety rules in the first half of 2027, while Senator Elizabeth Warren, the Journal reports, is expected to urge putting government inspectors in AI labs.</p><img src="https://images.wsj.net/im-39903776/social" alt="The AI Backlash Builds" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a">The AI Backlash Builds</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 07:20:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
