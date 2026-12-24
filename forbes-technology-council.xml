@@ -6,7 +6,7 @@
     <atom:link href="https://www.forbes.com/councils/forbestechcouncil/" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and innovation insights from Forbes Technology Council</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:58:36 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:17:22 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
@@ -825,46 +825,6 @@
       <description><![CDATA[<p>CLOUDSUFI CEO Irfan Khan argues that AI systems working from outdated data give confident, sourced answers that are wrong, so keeping data current must be budgeted as an ongoing cost rather than a launch task. Khan proposes that every production AI system have a defined decision, a freshness requirement, a single named data owner and someone able to pause it quickly.</p><p>Khan cites Gartner's prediction that 60% of AI projects without AI-ready data will be abandoned through 2026. AI does more than inherit old records, Khan warns: it "makes stale data persuasive".</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b1974b222a9d031aa3728d7/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Your AI Is Confidently Wrong, And It Cited Its Source" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/10/your-ai-is-confidently-wrong-and-it-cited-its-source">Your AI Is Confidently Wrong, And It Cited Its Source</a> - forbes.com</li></ul>]]></description>
       <dc:creator>Irfan Khan</dc:creator>
       <pubDate>Thu, 10 Dec 2026 14:52:24 -0700</pubDate>
-    </item>
-    <item>
-      <title>18 Workloads That Could Benefit From Edge Computing</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/10/18-workloads-that-could-benefit-from-edge-computing</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/10/18-workloads-that-could-benefit-from-edge-computing</guid>
-      <description><![CDATA[<p>Forbes Technology Council members identify 18 workloads that companies may be running in a central cloud when processing them at or near the edge would work better. Their suggestions range from identity checks and call transcription to factory anomaly detection and power-grid fault isolation, usually justified when latency, weak connectivity, bandwidth costs or data residency rules matter.</p><p>Nikhil Jathar of AvanSaber Technologies suggests checking captured documents on mobile devices so field workers learn right away when a receipt is unreadable. Richard Paul of NTT Data says inspection models belong next to the camera when a short delay could let a defect ship.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6b1ac0458c0a4a383ef4bd5c/0x0.jpg?format=jpg&amp;crop=4879,3254,x0,y201,safe&amp;height=900&amp;width=1600&amp;fit=bounds" alt="18 Workloads That Could Benefit From Edge Computing" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/10/18-workloads-that-could-benefit-from-edge-computing">18 Workloads That Could Benefit From Edge Computing</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Expert Panel, Forbes Technology Council</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 11:15:04 -0700</pubDate>
-    </item>
-    <item>
-      <title>AI Governance Is The Foundation For Responsible AI Adoption</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/10/ai-governance-is-the-foundation-for-responsible-ai-adoption</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/10/ai-governance-is-the-foundation-for-responsible-ai-adoption</guid>
-      <description><![CDATA[<p>Nick Damoulakis argues that companies bringing AI into their operations need governance covering what data tools can reach, how results get checked and who answers for their use, not just a list of approved apps. Damoulakis says those rules should be set alongside cost and feasibility before a tool is chosen or built, then revisited as AI use spreads.</p><p>Damoulakis points to NIST's AI Risk Management Framework, organized around govern, map, measure and manage, as a practical starting point. Trouble tends to start when ownership is unclear, Damoulakis warns, since an employee may assume IT approved a tool that IT may not know about.</p><img src="https://imageio.forbes.com/specials-images/imageserve/6aeb927f45eff33db7f1f994/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="AI Governance Is The Foundation For Responsible AI Adoption" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/10/ai-governance-is-the-foundation-for-responsible-ai-adoption">AI Governance Is The Foundation For Responsible AI Adoption</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Nick Damoulakis</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 04:45:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>The CIO's AI Challenge For The New Year: Mastering The Economics Of AI</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/10/the-cios-ai-challenge-for-the-new-year-mastering-the-economics-of-ai</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/10/the-cios-ai-challenge-for-the-new-year-mastering-the-economics-of-ai</guid>
-      <description><![CDATA[<p>Flexera CIO Conal Gallagher argues that in 2027 CIOs will be judged less on how fast they roll out AI and more on proving each investment makes economic sense. Gallagher recommends measuring unit costs, such as cost per workflow or completed task, and giving every AI use case an owner accountable for its spending and results.</p><p>KPMG's Global AI Pulse found that while 89% of organizations report getting measurable value from AI, only 12% consistently weigh that value against cost across the enterprise, Gallagher notes. Gallagher also says pricier models may be warranted for complex, business-critical work while cheaper ones can serve routine tasks, and recommends partnering closely with the CFO on AI spending.</p><img src="https://imageio.forbes.com/specials-images/imageserve/68a4b56e4b72f51334416609/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="The CIO's AI Challenge For The New Year: Mastering The Economics Of AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/10/the-cios-ai-challenge-for-the-new-year-mastering-the-economics-of-ai">The CIO's AI Challenge For The New Year: Mastering The Economics Of AI</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Conal Gallagher</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 04:30:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Sovereign AI Is Won Or Lost At Contract Signing: Four Key Terms To Settle</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/10/sovereign-ai-is-won-or-lost-at-contract-signing-four-key-terms-to-settle</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/10/sovereign-ai-is-won-or-lost-at-contract-signing-four-key-terms-to-settle</guid>
-      <description><![CDATA[<p>TrueFoundry co-founder and CEO Nikunj Bajaj argues that enterprise AI buyers should settle who controls their data, not just where it is stored, during contract negotiations before anything reaches production. Bajaj names four areas to nail down: jurisdiction and government access, limits on model routing and failover, independent ways to verify compliance, and the ability to switch providers.</p><p>A provider that fails over from a German-hosted model to a U.S. backup could keep service running while breaching residency rules, Bajaj warns. As Bajaj puts it, "A sovereignty clause your systems can’t enforce is only a suggestion."</p><img src="https://imageio.forbes.com/specials-images/imageserve/6ab6a10227197d4fd406df6a/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="Sovereign AI Is Won Or Lost At Contract Signing: Four Key Terms To Settle" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/10/sovereign-ai-is-won-or-lost-at-contract-signing-four-key-terms-to-settle">Sovereign AI Is Won Or Lost At Contract Signing: Four Key Terms To Settle</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Nikunj Bajaj</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 04:15:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>What Is Generative Engine Optimization For E-Commerce?</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/12/10/what-is-generative-engine-optimization-for-e-commerce</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/12/10/what-is-generative-engine-optimization-for-e-commerce</guid>
-      <description><![CDATA[<p>Azoma CEO Max Sinclair argues that brands optimizing for AI shopping assistants should watch not only whether those assistants mention their products but how they describe them. In Azoma's analysis of nearly 24 million AI answers, retailer assistants like Walmart's Sparky and Alexa for Shopping were far more critical of brands than ChatGPT and often neutral for lack of evidence.</p><p>Sparky said something negative in 10.5% of answers versus 2.3% for ChatGPT, though Sinclair notes the analysis covered brands Azoma tracks rather than a random sample. Sinclair advises brands to offer specific, verifiable product claims, answer common objections and keep product data consistent across their own sites and retailer listings.</p><img src="https://imageio.forbes.com/specials-images/imageserve/694ae4718905b616237fb5a6/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" alt="What Is Generative Engine Optimization For E-Commerce?" /><br /><h3>Sources:</h3><ul><li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/10/what-is-generative-engine-optimization-for-e-commerce">What Is Generative Engine Optimization For E-Commerce?</a> - forbes.com</li></ul>]]></description>
-      <dc:creator>Max Sinclair</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 04:00:00 -0700</pubDate>
     </item>
     </channel>
 </rss>

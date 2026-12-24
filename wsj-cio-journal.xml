@@ -6,10 +6,18 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:58:36 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:17:22 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
+    <item>
+      <title>This Coming Year in AI, Cash Will Be King</title>
+      <link>https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1</link>
+      <guid isPermaLink="true">https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1</guid>
+      <description><![CDATA[<p>In WSJ's last Morning Download of the year, Steven Rosenbush asks where the next trillion dollars for the AI infrastructure build-out will come from, and VAST Data co-founder Jeff Denworth told him capital has become the tightest constraint on it. The newsletter also previews two more 2027 enterprise trends from IT leaders and analysts: a push to rein in sprawling AI agents, and bigger tech budgets that IDC finds will go partly to price increases.</p><p>Smartsheet CIO and CISO Ravi Soin called the agent problem "a ghost payroll of AI agents." "Ask what share of a quoted increase is price and what share is new capability," IDC's Rick Villars advised tech leaders.</p><img src="https://images.wsj.net/im-70441282/social" alt="This Coming Year in AI, Cash Will Be King" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1">This Coming Year in AI, Cash Will Be King</a> - wsj.com</li></ul>]]></description>
+      <dc:creator>Steven Rosenbush</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 06:37:00 -0700</pubDate>
+    </item>
     <item>
       <title>Five Trends That Will Change Enterprise Tech in 2027</title>
       <link>https://www.wsj.com/cio-journal/five-trends-that-will-change-enterprise-tech-in-2027-85a5e1c2</link>
@@ -89,14 +97,6 @@
       <description><![CDATA[<p>Booz Allen Hamilton is building VoltBot, a voice-driven assistant that lets its software engineers describe an application out loud rather than type instructions, Chief Technology Officer Bill Vass said. Four teams in Vass's technology organization are already using it, and the company wants it available to every developer as part of onboarding.</p><p>Vass said VoltBot depends on recent gains in how AI understands and responds to speech, and he predicted a future in which "English becomes the new programming language". The newsletter also covers IBM's first quantum-computing revenue forecast, which targets a yearly order backlog of $5 billion by 2030.</p><img src="https://images.wsj.net/im-42445089/social" alt="Booz Allen Is Building a Coding Agent You Can Talk To" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/booz-allen-is-building-a-coding-agent-you-can-talk-to-fe905710">Booz Allen Is Building a Coding Agent You Can Talk To</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Belle Lin</dc:creator>
       <pubDate>Fri, 11 Dec 2026 07:14:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>UnitedHealth Bets on AI to Reshape Litigation</title>
-      <link>https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6</guid>
-      <description><![CDATA[<p>UnitedHealth Group has signed a multiyear deal with legal AI startup Syllo to deploy the startup's AI agent throughout its litigation team, WSJ's Morning Download reports. The company says the tool has halved the time needed to reach a first product on many labor-intensive tasks, and it expects annual savings in the tens of millions of dollars.</p><p>Chief legal officer Chris Zaetta said the move has been a "culture shift" for outside law firms, which have been "built around a business model involving the billable hour". The newsletter also cites a McKinsey Global Institute report estimating that as much as $12 trillion in U.S. value could be up for grabs from AI by 2035.</p><img src="https://images.wsj.net/im-86533586/social" alt="UnitedHealth Bets on AI to Reshape Litigation" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6">UnitedHealth Bets on AI to Reshape Litigation</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Belle Lin</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 07:24:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
