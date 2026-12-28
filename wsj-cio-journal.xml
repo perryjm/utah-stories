@@ -6,7 +6,7 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:25:32 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:18:57 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
@@ -81,14 +81,6 @@
       <description><![CDATA[<p>OpenAI's new Skydive feature lets people control a computer by speaking or typing, and Steven Rosenbush writes in WSJ's Morning Download that enterprise tech leaders should keep an eye on it. Rosenbush compares the voice interface to smartphones before the iPhone, while questioning whether it is a big enough advance for people to embrace widely.</p><p>OpenAI says Skydive runs more than 10 times faster than ChatGPT's existing computer-use tools and that it gives the model a continuous video view of the desktop instead of a loop of screenshots. The issue also notes that Oracle's cloud sales jumped 80%, to $14.33 billion, in its fiscal second quarter.</p><img src="https://images.wsj.net/im-78883466/social" alt="OpenAI Makes Pivotal Bet on Voice Interface" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd">OpenAI Makes Pivotal Bet on Voice Interface</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Tue, 15 Dec 2026 07:36:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Smarter AI Models, Bigger Bottlenecks</title>
-      <link>https://www.wsj.com/cio-journal/smarter-ai-models-bigger-bottlenecks-797277df</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/smarter-ai-models-bigger-bottlenecks-797277df</guid>
-      <description><![CDATA[<p>WSJ's Morning Download says that while OpenAI's new GPT-6.3 Astra model beats rivals on most benchmarks by the company's account, many companies are still struggling to get returns from AI, often because decision makers can't keep pace with faster developers. The newsletter calls that often more a management problem than a technology one, citing a Wharton and GBK Collective survey in which the top AI performers weren't the biggest job cutters but more often reorganized how work gets done around AI.</p><p>Almog Goldstein, executive director of UC Berkeley's Open Innovation Labs, recalls that developers once took longer than a vacation to work through a product manager's feature list, adding, "Now it's the opposite". The issue also reports figures seen by the Journal showing OpenAI's sales grew 3% from October to November, with corporate sales up just 1%.</p><img src="https://images.wsj.net/im-80640019/social" alt="Smarter AI Models, Bigger Bottlenecks" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/smarter-ai-models-bigger-bottlenecks-797277df">Smarter AI Models, Bigger Bottlenecks</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Tom Loftus</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 07:32:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
