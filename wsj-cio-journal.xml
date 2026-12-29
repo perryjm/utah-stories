@@ -6,7 +6,7 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:18:57 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:01:54 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
@@ -73,14 +73,6 @@
       <description><![CDATA[<p>TPG is leading a $4 billion strategic investment in Databricks that would value the data-analytics and AI software company at $236 billion, 24% above its August valuation. The company plans to put the money into its new Unity Ontology knowledge layer and its Genie agent, and Chief Executive Ali Ghodsi said it may also acquire smaller startups in areas such as cybersecurity.</p><p>Databricks said its annual revenue run rate passed $8 billion in the quarter that ended in October. Ghodsi has defended staying private for now, calling the "crazy gyrations" of public trading unappealing.</p><img src="https://images.wsj.net/im-16783238/social" alt="Databricks Hits $236 Billion Valuation With New Investment" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1">Databricks Hits $236 Billion Valuation With New Investment</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Belle Lin</dc:creator>
       <pubDate>Wed, 16 Dec 2026 06:00:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>OpenAI Makes Pivotal Bet on Voice Interface</title>
-      <link>https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd</guid>
-      <description><![CDATA[<p>OpenAI's new Skydive feature lets people control a computer by speaking or typing, and Steven Rosenbush writes in WSJ's Morning Download that enterprise tech leaders should keep an eye on it. Rosenbush compares the voice interface to smartphones before the iPhone, while questioning whether it is a big enough advance for people to embrace widely.</p><p>OpenAI says Skydive runs more than 10 times faster than ChatGPT's existing computer-use tools and that it gives the model a continuous video view of the desktop instead of a loop of screenshots. The issue also notes that Oracle's cloud sales jumped 80%, to $14.33 billion, in its fiscal second quarter.</p><img src="https://images.wsj.net/im-78883466/social" alt="OpenAI Makes Pivotal Bet on Voice Interface" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd">OpenAI Makes Pivotal Bet on Voice Interface</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 07:36:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
