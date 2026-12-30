@@ -6,7 +6,7 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:01:54 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:18:27 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
@@ -57,22 +57,6 @@
       <description><![CDATA[<p>The WSJ's Morning Download says underlying tech demand remains strong despite broad headwinds, citing Oracle's 80% jump in cloud revenue and a Bloomberg report that Anthropic is negotiating to raise roughly $17 billion for Nvidia chips. Citing Mergermarket data, the Journal reports that 2026 global dealmaking reached $5.61 trillion, its second-highest total, as tech deals rose 24% to $1.44 trillion.</p><p>Mergermarket's Lucinda Guthrie told the Journal that companies are taking "bold bets" to reposition themselves. The newsletter also previews Commerce Secretary Howard Lutnick's Thursday Senate testimony, as the Journal reports his department largely ignored warning signs that Nvidia chips were reaching China through smuggling.</p><img src="https://images.wsj.net/im-00318685/social" alt="Underlying Technology Demand Remains Strong" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136">Underlying Technology Demand Remains Strong</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Steven Rosenbush</dc:creator>
       <pubDate>Thu, 17 Dec 2026 07:52:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Business Software As We Know It Is Changing Forever</title>
-      <link>https://www.wsj.com/cio-journal/business-software-as-we-know-it-is-changing-forever-b43bc518</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/business-software-as-we-know-it-is-changing-forever-b43bc518</guid>
-      <description><![CDATA[<p>In WSJ's Morning Download, Coatue Management co-founder Thomas Laffont predicts that today's business apps will give way to AI that builds views on demand from a company's shared data, a thesis behind his continued investment in Databricks. Belle Lin reports that Databricks is raising $4 billion at a $236 billion valuation and has announced a context layer for AI agents called Unity Ontology.</p><p>"We're going to lose this concept of apps," Laffont said. The issue also cites Spencer Stuart data showing that 65% of S&P 500 CIOs hired in the year through June 2026 came from another company.</p><img src="https://images.wsj.net/im-69584392/social" alt="Business Software As We Know It Is Changing Forever" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/business-software-as-we-know-it-is-changing-forever-b43bc518">Business Software As We Know It Is Changing Forever</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Belle Lin</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 07:33:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Databricks Hits $236 Billion Valuation With New Investment</title>
-      <link>https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1</guid>
-      <description><![CDATA[<p>TPG is leading a $4 billion strategic investment in Databricks that would value the data-analytics and AI software company at $236 billion, 24% above its August valuation. The company plans to put the money into its new Unity Ontology knowledge layer and its Genie agent, and Chief Executive Ali Ghodsi said it may also acquire smaller startups in areas such as cybersecurity.</p><p>Databricks said its annual revenue run rate passed $8 billion in the quarter that ended in October. Ghodsi has defended staying private for now, calling the "crazy gyrations" of public trading unappealing.</p><img src="https://images.wsj.net/im-16783238/social" alt="Databricks Hits $236 Billion Valuation With New Investment" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1">Databricks Hits $236 Billion Valuation With New Investment</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Belle Lin</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
