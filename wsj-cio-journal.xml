@@ -6,7 +6,7 @@
     <atom:link href="https://www.wsj.com/cio-journal" rel="self" type="application/rss+xml"/>
     <description>Technology leadership and enterprise technology news from CIO Journal</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:18:27 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:26:52 -0700</lastBuildDate>
     <generator>Claude Code (Playwright MCP capture)</generator>
 
 
@@ -49,14 +49,6 @@
       <description><![CDATA[<p>Venture capitalist John Doerr is backing Tom Health, a new AI digital health company he says will give every American a personal AI doctor, as part of a bid to overhaul U.S. primary care, the WSJ's Morning Download reports. Doerr said Tom Health aims by the end of next year to take in the records of 3 million consenting patients in 15 states and reach 12 large health systems.</p><p>Doerr said Tom Health isn't meant to replace human doctors, adding, "I don't believe that AI is going to cure all diseases, at least not anytime soon." The newsletter also recaps Commerce Secretary Howard Lutnick's Senate testimony on AI chip smuggling and a Tata Consultancy Services study in which 70% of manufacturing leaders said at least some plant expansion had been blocked because returns fell short.</p><img src="https://images.wsj.net/im-86078215/social" alt="Venture Capitalist John Doerr Wants to Fix Primary Care with AI" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c">Venture Capitalist John Doerr Wants to Fix Primary Care with AI</a> - wsj.com</li></ul>]]></description>
       <dc:creator>Belle Lin</dc:creator>
       <pubDate>Fri, 18 Dec 2026 06:17:00 -0700</pubDate>
-    </item>
-    <item>
-      <title>Underlying Technology Demand Remains Strong</title>
-      <link>https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136</link>
-      <guid isPermaLink="true">https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136</guid>
-      <description><![CDATA[<p>The WSJ's Morning Download says underlying tech demand remains strong despite broad headwinds, citing Oracle's 80% jump in cloud revenue and a Bloomberg report that Anthropic is negotiating to raise roughly $17 billion for Nvidia chips. Citing Mergermarket data, the Journal reports that 2026 global dealmaking reached $5.61 trillion, its second-highest total, as tech deals rose 24% to $1.44 trillion.</p><p>Mergermarket's Lucinda Guthrie told the Journal that companies are taking "bold bets" to reposition themselves. The newsletter also previews Commerce Secretary Howard Lutnick's Thursday Senate testimony, as the Journal reports his department largely ignored warning signs that Nvidia chips were reaching China through smuggling.</p><img src="https://images.wsj.net/im-00318685/social" alt="Underlying Technology Demand Remains Strong" /><br /><h3>Sources:</h3><ul><li><a href="https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136">Underlying Technology Demand Remains Strong</a> - wsj.com</li></ul>]]></description>
-      <dc:creator>Steven Rosenbush</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 07:52:00 -0700</pubDate>
     </item>
     </channel>
 </rss>
